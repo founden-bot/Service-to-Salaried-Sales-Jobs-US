@@ -1,0 +1,888 @@
+{
+ "site": "https://salesjobs.now",
+ "page": "https://salesjobs.now/service-to-sales-jobs",
+ "license": "CC BY 4.0, credit SalesJobs.Now",
+ "read": "2026-12-30",
+ "total_open": 37,
+ "employers": 36,
+ "posted_band_usd": {
+  "low": 53000,
+  "median": 62500,
+  "high": 105900,
+  "samples": 37
+ },
+ "jobs": [
+  {
+   "id": "bd13b7f65eb4",
+   "company": "USAA",
+   "company_slug": "usaa",
+   "title": "Insurance Sales & Service Rep | Licensed & Entry-Level Opportunities | Up to $2,000 Signing Bonus",
+   "place": "San Antonio I, TX",
+   "states": [
+    "TX"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$43,680-$69,930 per year",
+   "annual_low_usd": 43680,
+   "annual_high_usd": 69930,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Whether you're already licensed or just beginning your insurance career, USAA provides comprehensive paid training, licensing support, and development opportunities to help yo",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/insurance-sales-service-rep-licensed-entry-level-opportunities-up-to-2-000-bd13b7f65eb4"
+  },
+  {
+   "id": "e19b384a0ba7",
+   "company": "Liberty Mutual",
+   "company_slug": "liberty-mutual",
+   "title": "Bilingual Personal Lines Inside Sales Representative Hybrid",
+   "place": "Plano, TX; Liberty Lake, WA",
+   "states": [
+    "TX",
+    "WA"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$58,000-$65,000 per year",
+   "annual_low_usd": 58000,
+   "annual_high_usd": 65000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Description Are you Bilingual, English and Spanish, sales or customer service professional looking to grow your career with a Fortune 100 company and unlimited earning potenti",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/bilingual-personal-lines-inside-sales-representative-hybrid-e19b384a0ba7"
+  },
+  {
+   "id": "0db861fd-0b85-4fdc-a1da-df65d18819c8",
+   "company": "Bob's Discount Furniture",
+   "company_slug": "bobs-discount-furniture",
+   "title": "Retail Outlet Sales Associate",
+   "place": "Rivergate, TN Outlet, United States of America",
+   "states": [
+    "TN"
+   ],
+   "remote": false,
+   "setting": "floor",
+   "pay_text": "$45,000-$65,000 per year",
+   "annual_low_usd": 45000,
+   "annual_high_usd": 65000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Previous retail or customer service experience",
+   "extra_requirement": null,
+   "backgrounds": [
+    "retail",
+    "customer-service"
+   ],
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/?role=0db861fd-0b85-4fdc-a1da-df65d18819c8"
+  },
+  {
+   "id": "5565dcca09ec",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "SDR",
+   "place": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$70,000 per year",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 70000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "High-upside career changers (e.g., former lawyers or college athletes) are welcome.",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/sdr-5565dcca09ec"
+  },
+  {
+   "id": "05742bb0-4f7f-436b-bbdc-2f8763ed5434",
+   "company": "Varsity Brands",
+   "company_slug": "varsity-brands",
+   "title": "Field Sales Professional - Bedford, NH",
+   "place": "Manchester, NH, United States",
+   "states": [
+    "NH"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$55,000-$70,000 per year",
+   "annual_low_usd": 55000,
+   "annual_high_usd": 70000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "3+ years' business-to-business (B2B) outside sales experience (preferably in sporting goods) OR coaching/sports-related background.",
+   "extra_requirement": "Associate's degree or equivalent work experience",
+   "backgrounds": [],
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/?role=05742bb0-4f7f-436b-bbdc-2f8763ed5434"
+  },
+  {
+   "id": "a1584d35-bdf7-4fe4-8270-ab798092362b",
+   "company": "New York Life",
+   "company_slug": "new-york-life",
+   "title": "New Business Service Representative",
+   "place": "Bridgewater, Massachusetts +4 more",
+   "states": [],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$43,000-$50,000 per year",
+   "annual_low_usd": 43000,
+   "annual_high_usd": 50000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "The ideal candidate should have 2 or more years of customer service and administrative experience",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/?role=a1584d35-bdf7-4fe4-8270-ab798092362b"
+  },
+  {
+   "id": "0ba6af579480",
+   "company": "SewerAI",
+   "company_slug": "sewerai",
+   "title": "Sales Development Representative",
+   "place": "Remote",
+   "states": [],
+   "remote": true,
+   "setting": "phone",
+   "pay_text": "$60,000/yr",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 60000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-0ba6af579480"
+  },
+  {
+   "id": "62342737406b",
+   "company": "Overjet",
+   "company_slug": "overjet",
+   "title": "Sales Development Representative (West Palm Beach, FL based)",
+   "place": "West Palm Beach, FL",
+   "states": [
+    "FL"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$60,000–$65,000/yr",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 65000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-west-palm-beach-fl-based-62342737406b"
+  },
+  {
+   "id": "50013a11-d4db-4910-af87-da227ac0b943",
+   "company": "NetBox Labs",
+   "company_slug": "netbox-labs",
+   "title": "Partner Concierge- Central ",
+   "place": "Remote",
+   "states": [],
+   "remote": true,
+   "setting": "after",
+   "pay_text": "$65,000-$75,000 per year",
+   "annual_low_usd": 65000,
+   "annual_high_usd": 75000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Early-career professional: recent graduate or 1–3 years of experience in tech startups, partner ecosystems, sales operations, or customer success.",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/?role=50013a11-d4db-4910-af87-da227ac0b943"
+  },
+  {
+   "id": "5db3a6497923",
+   "company": "Motorola Solutions",
+   "company_slug": "motorola-solutions",
+   "title": "Sales Development Representative",
+   "place": "Chicago, IL",
+   "states": [
+    "IL"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$48,000–$52,000/yr",
+   "annual_low_usd": 48000,
+   "annual_high_usd": 52000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-5db3a6497923"
+  },
+  {
+   "id": "b356bfc79526",
+   "company": "Slide",
+   "company_slug": "slide",
+   "title": "Sales Development Representative",
+   "place": "Orange, CA",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$40,000–$50,000/yr",
+   "annual_low_usd": 40000,
+   "annual_high_usd": 50000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-12-23",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-b356bfc79526"
+  },
+  {
+   "id": "3bd718cccd60",
+   "company": "Foley",
+   "company_slug": "foley",
+   "title": "Business Development Representative",
+   "place": "Boston, MA",
+   "states": [
+    "MA"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$50,000/yr",
+   "annual_low_usd": 50000,
+   "annual_high_usd": 50000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://salesjobs.now/jobs/business-development-representative-3bd718cccd60"
+  },
+  {
+   "id": "32d92d1cf7a6",
+   "company": "Epicor",
+   "company_slug": "epicor",
+   "title": "Business Development Representative | Distribution",
+   "place": "Minneapolis, MN",
+   "states": [
+    "MN"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$46,000–$70,000/yr",
+   "annual_low_usd": 46000,
+   "annual_high_usd": 70000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/business-development-representative-distribution-32d92d1cf7a6"
+  },
+  {
+   "id": "06d31a138f45",
+   "company": "Ayers Basement Systems",
+   "company_slug": "ayers-basement-systems",
+   "title": "Inside Sales Coordinator",
+   "place": "Lansing, MI",
+   "states": [
+    "MI"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$65,000–$85,000/yr",
+   "annual_low_usd": 65000,
+   "annual_high_usd": 85000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/inside-sales-coordinator-06d31a138f45"
+  },
+  {
+   "id": "c644a9f76d55",
+   "company": "Crunchtime",
+   "company_slug": "crunchtime",
+   "title": "Atlanta Hiring Event: Business Development Representative",
+   "place": "Atlanta, GA",
+   "states": [
+    "GA"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$45,000–$55,000/yr",
+   "annual_low_usd": 45000,
+   "annual_high_usd": 55000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/atlanta-hiring-event-business-development-representative-c644a9f76d55"
+  },
+  {
+   "id": "31b1ef50ef4a",
+   "company": "Sunbelt Rentals",
+   "company_slug": "sunbelt-rentals",
+   "title": "Outbound Sales Representative",
+   "place": "Grapevine, TX",
+   "states": [
+    "TX"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$44,472–$61,149/yr",
+   "annual_low_usd": 44472,
+   "annual_high_usd": 61149,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-11-19",
+   "url": "https://salesjobs.now/jobs/outbound-sales-representative-31b1ef50ef4a"
+  },
+  {
+   "id": "0889c8c4f4e2",
+   "company": "Cetera Financial Group",
+   "company_slug": "cetera-financial-group",
+   "title": "Demand Center Outbound Sales Specialist",
+   "place": "Remote",
+   "states": [],
+   "remote": true,
+   "setting": "phone",
+   "pay_text": "$75,000/yr",
+   "annual_low_usd": 75000,
+   "annual_high_usd": 75000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/demand-center-outbound-sales-specialist-0889c8c4f4e2"
+  },
+  {
+   "id": "eafe652f6f7c",
+   "company": "Zoom",
+   "company_slug": "zoom",
+   "title": "Business Development Representative",
+   "place": "Remote (Massachusetts)",
+   "states": [
+    "MA"
+   ],
+   "remote": true,
+   "setting": "phone",
+   "pay_text": "$56,500–$105,900/yr",
+   "annual_low_usd": 56500,
+   "annual_high_usd": 105900,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-10-31",
+   "url": "https://salesjobs.now/jobs/business-development-representative-eafe652f6f7c"
+  },
+  {
+   "id": "da85e25a7408",
+   "company": "OpenGov",
+   "company_slug": "opengov",
+   "title": "Sales Development Representative",
+   "place": "San Francisco, CA",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$65,000–$75,000/yr",
+   "annual_low_usd": 65000,
+   "annual_high_usd": 75000,
+   "is_ote": false,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-10-30",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-da85e25a7408"
+  },
+  {
+   "id": "dcfda2d8d3b2",
+   "company": "SPS Commerce",
+   "company_slug": "sps-commerce",
+   "title": "Sales Development Representative",
+   "place": "Minneapolis, MN",
+   "states": [
+    "MN"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$60,000/yr OTE",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 60000,
+   "is_ote": true,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Posting explicitly counts prior experience working with people (customer service, hospitality, or retail).",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service",
+    "hospitality",
+    "retail"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-dcfda2d8d3b2"
+  },
+  {
+   "id": "4de81e6b-b51a-4fca-8538-db2615ef6637",
+   "company": "Mohawk Industries",
+   "company_slug": "mohawk-industries",
+   "title": "ASSOCIATE SALES REPRESENTATIVE",
+   "place": "Los Angeles, California +2 more",
+   "states": [],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$47,000-$59,000 per year",
+   "annual_low_usd": 47000,
+   "annual_high_usd": 59000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "High School Diploma required, no experience needed",
+   "extra_requirement": "High school diploma",
+   "backgrounds": [],
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/?role=4de81e6b-b51a-4fca-8538-db2615ef6637"
+  },
+  {
+   "id": "c7cfb179-cc69-4225-a9cc-0a849e9f8bbb",
+   "company": "Harper",
+   "company_slug": "harper",
+   "title": "Sales Development Representative",
+   "place": "San Francisco, CA, United States",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$70,000-$85,000 per year",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 85000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Insurance, fintech, or SDR experience and a second language help, and none is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/?role=c7cfb179-cc69-4225-a9cc-0a849e9f8bbb"
+  },
+  {
+   "id": "5bd3c252-48e7-44bf-9c14-d76331236f15",
+   "company": "ADT",
+   "company_slug": "adt",
+   "title": "Residential Sales Representative",
+   "place": "Sacramento, CA, United States",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$95,000 per year",
+   "annual_low_usd": 95000,
+   "annual_high_usd": 95000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Consumer sales experience is preferred but not required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/?role=5bd3c252-48e7-44bf-9c14-d76331236f15"
+  },
+  {
+   "id": "6081b9a3-fc5b-47c6-bd89-539fd6511aca",
+   "company": "Universal Energy Solutions",
+   "company_slug": "universal-energy-solutions",
+   "title": "Entry Level Account Manager - Schaumburg, IL",
+   "place": "Schaumburg, IL, United States",
+   "states": [
+    "IL"
+   ],
+   "remote": false,
+   "setting": "after",
+   "pay_text": "$55,000-$65,000 per year",
+   "annual_low_usd": 55000,
+   "annual_high_usd": 65000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "we welcome applications from recent graduates and entry-level candidates ready to learn.",
+   "extra_requirement": "Bachelor's degree or relevant experience",
+   "backgrounds": [],
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/?role=6081b9a3-fc5b-47c6-bd89-539fd6511aca"
+  },
+  {
+   "id": "06528d7d-ad30-4494-a44d-c79284fd03bf",
+   "company": "Home Genius Exteriors",
+   "company_slug": "home-genius-exteriors",
+   "title": "Sales Representative Hourly Pay + Bonuses",
+   "place": "Lemoyne, PA, United States",
+   "states": [
+    "PA"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$65,000 - $90,000 / year",
+   "annual_low_usd": 65000,
+   "annual_high_usd": 90000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Are you a recent grad or motivated individual looking to break into sales?",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/?role=06528d7d-ad30-4494-a44d-c79284fd03bf"
+  },
+  {
+   "id": "b3c9363d-ea45-41fe-87ea-2f78c3ee0324",
+   "company": "3 Day Blinds",
+   "company_slug": "3-day-blinds",
+   "title": "Sales Representative",
+   "place": "Pleasanton, CA, United States",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$68,200-$87,100 per year",
+   "annual_low_usd": 68200,
+   "annual_high_usd": 87100,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Experience in sales, retail, hospitality, customer service, real estate, or home improvement is welcomed but not required.",
+   "extra_requirement": null,
+   "backgrounds": [
+    "hospitality",
+    "retail",
+    "customer-service"
+   ],
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/?role=b3c9363d-ea45-41fe-87ea-2f78c3ee0324"
+  },
+  {
+   "id": "2a76ea771f8d",
+   "company": "City Wide Facility Solutions",
+   "company_slug": "city-wide-facility-solutions",
+   "title": "Business Development Specialist",
+   "place": "Kent, WA",
+   "states": [
+    "WA"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$50,000–$55,000/yr",
+   "annual_low_usd": 50000,
+   "annual_high_usd": 55000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Posting explicitly states no prior sales experience is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-24",
+   "url": "https://salesjobs.now/jobs/business-development-specialist-2a76ea771f8d"
+  },
+  {
+   "id": "d55c124bf501",
+   "company": "Meow",
+   "company_slug": "meow",
+   "title": "GTM Associate",
+   "place": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$70,000–$90,000/yr",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 90000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Posting explicitly states no prior sales experience is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-20",
+   "url": "https://salesjobs.now/jobs/gtm-associate-d55c124bf501"
+  },
+  {
+   "id": "626658251032",
+   "company": "Umdasch Group",
+   "company_slug": "umdasch",
+   "title": "Associate Account Manager, Sales Development",
+   "place": "Kenilworth, NJ",
+   "states": [
+    "NJ"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$85,000–$105,000/yr",
+   "annual_low_usd": 85000,
+   "annual_high_usd": 105000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Posting explicitly states no prior sales experience is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/associate-account-manager-sales-development-626658251032"
+  },
+  {
+   "id": "11a334f7ca79",
+   "company": "Howden",
+   "company_slug": "howden-insurance-ireland",
+   "title": "Business Development Analyst",
+   "place": "WeWork, NY",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$85,000–$110,000/yr",
+   "annual_low_usd": 85000,
+   "annual_high_usd": 110000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Posting explicitly states no prior sales experience is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/business-development-analyst-11a334f7ca79"
+  },
+  {
+   "id": "3e35bceff335",
+   "company": "Cyncly",
+   "company_slug": "cyncly",
+   "title": "Sales Development Representative",
+   "place": "Remote",
+   "states": [],
+   "remote": true,
+   "setting": "phone",
+   "pay_text": "$52,500/yr",
+   "annual_low_usd": 52500,
+   "annual_high_usd": 52500,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Posting explicitly states no prior sales experience is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-3e35bceff335"
+  },
+  {
+   "id": "63ad476f19dc",
+   "company": "Chubb",
+   "company_slug": "chubb",
+   "title": "Chubb Associate, Sales & Distribution",
+   "place": "Whitehouse Station, NJ",
+   "states": [
+    "NJ"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$60,000–$75,000/yr",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 75000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Posting explicitly states no prior sales experience is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/chubb-associate-sales-distribution-63ad476f19dc"
+  },
+  {
+   "id": "24b2bed03137",
+   "company": "Bisnow",
+   "company_slug": "bisnow",
+   "title": "Entry Level Business Development Representative",
+   "place": "Los Angeles, CA, Santa Monica, CA",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$50,000–$55,000/yr",
+   "annual_low_usd": 50000,
+   "annual_high_usd": 55000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Posting explicitly states no prior sales experience is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/entry-level-business-development-representative-24b2bed03137"
+  },
+  {
+   "id": "c7cfb179cc69",
+   "company": "Harper",
+   "company_slug": "harper",
+   "title": "Sales Development Representative",
+   "place": "San Francisco, CA",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$70,000–$85,000/yr",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 85000,
+   "is_ote": false,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Posting explicitly states no prior sales experience is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-11-01",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-c7cfb179cc69"
+  },
+  {
+   "id": "25defbf5-0406-4672-80dd-107880757caa",
+   "company": "Hibu",
+   "company_slug": "hibu",
+   "title": "Outside Sales Representative",
+   "place": "Beverly, MA, USA",
+   "states": [
+    "MA"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$100,000-$120,000 per year OTE",
+   "annual_low_usd": 100000,
+   "annual_high_usd": 120000,
+   "is_ote": true,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Whether you have some sales experience or are new to sales, Hibu is here to set you up with best-in-class training",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/?role=25defbf5-0406-4672-80dd-107880757caa"
+  },
+  {
+   "id": "2fb91ee5cb35",
+   "company": "Thomson Reuters",
+   "company_slug": "thomson-reuters",
+   "title": "Business Development Representative",
+   "place": "Eagan, MN",
+   "states": [
+    "MN"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$66,500–$123,500/yr OTE",
+   "annual_low_usd": 66500,
+   "annual_high_usd": 123500,
+   "is_ote": true,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Posting explicitly states no prior sales experience is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-24",
+   "url": "https://salesjobs.now/jobs/business-development-representative-2fb91ee5cb35"
+  },
+  {
+   "id": "6630fdda7d26",
+   "company": "Numeral",
+   "company_slug": "numeral",
+   "title": "Sales Development Representative",
+   "place": "Austin, TX",
+   "states": [
+    "TX"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$85,000/yr OTE",
+   "annual_low_usd": 85000,
+   "annual_high_usd": 85000,
+   "is_ote": true,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Posting explicitly states no prior sales experience is required.",
+   "extra_requirement": null,
+   "backgrounds": [],
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-6630fdda7d26"
+  }
+ ]
+}
