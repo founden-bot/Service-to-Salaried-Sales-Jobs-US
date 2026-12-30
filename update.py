@@ -462,7 +462,7 @@ def main():
         f"**{total_open:,} open salaried roles across {employers:,} US employers. Typical posted pay: {band_str}. Updated {read_day}.**",
         "",
         f"- [Browse live openings with filters on SalesJobs.Now]({hub_link})",
-        f"- [Try a free 3-minute sales practice call with a buyer from your industry]({link('/is-sales-right-for-me')}) ([Server/Bartender]({link('/is-sales-right-for-me/server')}) | [Retail/Shop]({link('/is-sales-right-for-me/retail')}) | [Customer Service]({link('/is-sales-right-for-me/customer-service')}))",
+        f"- [Try a free 3-minute sales practice call with a buyer from your industry]({link('/is-sales-right-for-me')}): [Server/Bartender]({link('/is-sales-right-for-me/server')}), [Retail/Shop]({link('/is-sales-right-for-me/retail')}), [Customer Service]({link('/is-sales-right-for-me/customer-service')})",
         f"- [2027 remote SaaS SDR starting base and 90-day ramp benchmark]({link('/remote-sdr-career-switcher?from=hospitality-retail')})",
         "- Machine-readable open dataset (CC BY 4.0): [data/jobs.json](data/jobs.json)",
         "",
