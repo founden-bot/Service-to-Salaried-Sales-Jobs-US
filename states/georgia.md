@@ -1,18 +1,19 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Georgia"
-description: "9 full-time salaried sales roles in Georgia accepting customer-facing service backgrounds. Updated 2026-12-30."
+description: "10 full-time salaried sales roles in Georgia accepting customer-facing service backgrounds. Updated 2026-12-31."
 ---
 
 # Salaried Service-to-Sales Jobs in Georgia
 
-**9 live salaried openings in Georgia. Updated 2026-12-30.**
+**10 live salaried openings in Georgia. Updated 2026-12-31.**
 
 [More entry-level sales roles in Georgia on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=GA&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 
 | Company | Role & Verbatim Posting Proof | Location | Posted Annual Pay |
 |---|---|---|---|
+| Crunchtime | [Atlanta Hiring Event: Business Development Representative](https://salesjobs.now/jobs/atlanta-hiring-event-business-development-representative-c644a9f76d55?pay=base&fromBase=45000&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "6–12+ months of experience in professional sales, sales internships, sports marketing/ticket sales, retail, customer-facing roles" (Also asks: A bachelor's degree, or 6, 12 months of experience) | Atlanta, Georgia, United States | $45,000-$55,000 per year |
 | Johnson Controls | [BEST Technical Sales Trainee - Fire - Atlanta, GA](https://salesjobs.now/jobs/best-technical-sales-trainee-fire-atlanta-ga-c39549ab0999?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Internship, co-op, engineering, sales, or customer-facing experience" (Also asks: Recent college graduate (degree implied by the program)) | Roswell-Georgia-United States of America | $89,800 per year |
-| Crunchtime | [Atlanta Hiring Event: Business Development Representative](https://salesjobs.now/jobs/atlanta-hiring-event-business-development-representative-c644a9f76d55?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "6–12+ months of experience in professional sales, sales internships, sports marketing/ticket sales, retail, customer-facing roles" (Also asks: A bachelor's degree, or 6, 12 months of experience) | Atlanta, Georgia, United States | $45,000-$55,000 per year |
+| OpenGov | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-b1667e801a3a?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "0–2 years of experience in sales, a customer-facing role, or anything that sharpened your communication - internships, campus jobs, retail, service industry" | US / Georgia / Atlanta | $50,000-$60,000 per year |
 | Wolters Kluwer | [Senior Sales Business Retention Associate](https://salesjobs.now/jobs/senior-sales-business-retention-associate-dd0d5645d9a6?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "2+ years of experience in customer retention, account management, customer success, sales support, or a related customer-facing role" | Kennesaw, GA, United States | $40,000-$67,550 per year |
 | Docebo | [Business Development Representative, Mid-Market](https://salesjobs.now/jobs/business-development-representative-mid-market-944af83e94f5?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "1+ year of experience in a customer-facing role such as retail, hospitality, or similar environments." | Athens, Georgia | $72,716-$97,002 per year |
 | Momentive Software | [Account Executive](https://salesjobs.now/jobs/account-executive-f18539c64c9b?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "with internship or work experience in sales, customer service, or other performance-driven roles" | Atlanta, GA; Groton, CT | $55,000 per year |

@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Rhode Island"
-description: "2 full-time salaried sales roles in Rhode Island accepting customer-facing service backgrounds. Updated 2026-12-30."
+description: "2 full-time salaried sales roles in Rhode Island accepting customer-facing service backgrounds. Updated 2026-12-31."
 ---
 
 # Salaried Service-to-Sales Jobs in Rhode Island
 
-**2 live salaried openings in Rhode Island. Updated 2026-12-30.**
+**2 live salaried openings in Rhode Island. Updated 2026-12-31.**
 
 [More entry-level sales roles in Rhode Island on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=RI&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 
