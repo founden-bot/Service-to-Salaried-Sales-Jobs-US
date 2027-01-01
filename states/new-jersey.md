@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in New Jersey"
-description: "4 full-time salaried sales roles in New Jersey accepting customer-facing service backgrounds. Updated 2026-12-31."
+description: "4 full-time salaried sales roles in New Jersey accepting customer-facing service backgrounds. Updated 2027-01-01."
 ---
 
 # Salaried Service-to-Sales Jobs in New Jersey
 
-**4 live salaried openings in New Jersey. Updated 2026-12-31.**
+**4 live salaried openings in New Jersey. Updated 2027-01-01.**
 
 [More entry-level sales roles in New Jersey on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=NJ&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

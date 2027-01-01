@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in California"
-description: "33 full-time salaried sales roles in California accepting customer-facing service backgrounds. Updated 2026-12-31."
+description: "33 full-time salaried sales roles in California accepting customer-facing service backgrounds. Updated 2027-01-01."
 ---
 
 # Salaried Service-to-Sales Jobs in California
 
-**33 live salaried openings in California. Updated 2026-12-31.**
+**33 live salaried openings in California. Updated 2027-01-01.**
 
 [More entry-level sales roles in California on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=CA&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Oklahoma"
-description: "1 full-time salaried sales roles in Oklahoma accepting customer-facing service backgrounds. Updated 2026-12-31."
+description: "1 full-time salaried sales roles in Oklahoma accepting customer-facing service backgrounds. Updated 2027-01-01."
 ---
 
 # Salaried Service-to-Sales Jobs in Oklahoma
 
-**1 live salaried openings in Oklahoma. Updated 2026-12-31.**
+**1 live salaried openings in Oklahoma. Updated 2027-01-01.**
 
 [More entry-level sales roles in Oklahoma on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=OK&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

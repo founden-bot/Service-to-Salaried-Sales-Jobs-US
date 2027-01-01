@@ -1,11 +1,11 @@
 ---
 title: "Inside & Phone Sales (SDR, BDR, Inside Sales)"
-description: "94 live US salaried inside & phone sales (sdr, bdr, inside sales) openings welcoming service backgrounds. Updated 2026-12-31."
+description: "94 live US salaried inside & phone sales (sdr, bdr, inside sales) openings welcoming service backgrounds. Updated 2027-01-01."
 ---
 
 # Inside & Phone Sales (SDR, BDR, Inside Sales)
 
-**94 live salaried openings. Updated 2026-12-31.**
+**94 live salaried openings. Updated 2027-01-01.**
 
 Desk-based or remote phone and video sales roles with posted annual salary.
 

@@ -1,11 +1,11 @@
 ---
 title: "Customer Success & Account Management"
-description: "51 live US salaried customer success & account management openings welcoming service backgrounds. Updated 2026-12-31."
+description: "51 live US salaried customer success & account management openings welcoming service backgrounds. Updated 2027-01-01."
 ---
 
 # Customer Success & Account Management
 
-**51 live salaried openings. Updated 2026-12-31.**
+**51 live salaried openings. Updated 2027-01-01.**
 
 Working with customers who already bought: onboarding, renewals, and account growth.
 
@@ -58,9 +58,9 @@ Working with customers who already bought: onboarding, renewals, and account gro
 | Hellmann Worldwide Logistics | [National Account Management Representative, Ecommerce - USA](https://salesjobs.now/jobs/national-account-management-representative-ecommerce-usa-d8c7c9300f4a?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Minimum of four (4) years of sales, account management, business development, or customer-facing experience." (Also asks: Associate degree or equivalent experience in a business-related field) | Miami, United States of America | $140,000-$175,000 per year |
 | CDK Global | [Customer Success Manager - Bilingual](https://salesjobs.now/jobs/customer-success-manager-bilingual-381ae87fb21d?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Minimum 4 years of client services, marketing or sales experience." (Also asks: Bilingual; Salesforce experience) | Georgia - Home Office, United States | $70,000-$75,000 per year |
 | Renova One | [Account Manager](https://salesjobs.now/jobs/account-manager-85d80331fa15?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required" | Savannah, GA, United States | $55000-$60000/yr |
-| Renova One | [Account Manager](https://salesjobs.now/jobs/account-manager-aa5fd31f7130?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required" | Jacksonville, FL, United States | $55000-$60000/yr |
 | Samsara | [Customer Success Manager, Scale](https://salesjobs.now/jobs/customer-success-manager-scale-cd6dfbd1362c?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "2 – 4+ years of experience in a customer success, account management, sales, or strategic consulting role." (Also asks: Bachelor's degree from a 4-year institution) | Remote (US) | $72,887.5-$110,250 per year |
 | GlobalFoundries | [Customer Business Manager, Sales & Business Operations](https://salesjobs.now/jobs/customer-business-manager-sales-business-operations-d9596133068f?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "3 or more years of experience in customer-facing roles in any industry" | Austin | $72,000-$144,000 per year |
+| Renova One | [Account Manager](https://salesjobs.now/jobs/account-manager-aa5fd31f7130?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required" | Jacksonville, FL, United States | $55000-$60000/yr |
 | GlobalFoundries | [Customer Business Manager, Sales & Business Operations](https://salesjobs.now/jobs/customer-business-manager-sales-business-operations-2c6abd046379?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "3 or more years of experience in customer-facing roles in any industry" | Austin | $72,000-$144,000 per year |
 | Microsoft | [Cloud Solution Architect - Cloud & AI Data Platform](https://salesjobs.now/jobs/cloud-solution-architect-cloud-ai-data-platform-8b77ef61715b?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "4+ years experience working in a customer-facing role (e.g., internal and/or external)." | United States | $86,100 - $169,800 per year |
 | Octus | [Customer Success Specialist - Legal](https://salesjobs.now/jobs/customer-success-specialist-legal-e3ebbe40a48d?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "0-2 years of working experience in a customer facing role;" | New York, New York, United States | $70,000-$75,000 per year |

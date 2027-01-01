@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Washington"
-description: "8 full-time salaried sales roles in Washington accepting customer-facing service backgrounds. Updated 2026-12-31."
+description: "8 full-time salaried sales roles in Washington accepting customer-facing service backgrounds. Updated 2027-01-01."
 ---
 
 # Salaried Service-to-Sales Jobs in Washington
 
-**8 live salaried openings in Washington. Updated 2026-12-31.**
+**8 live salaried openings in Washington. Updated 2027-01-01.**
 
 [More entry-level sales roles in Washington on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=WA&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

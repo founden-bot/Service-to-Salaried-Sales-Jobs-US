@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Texas"
-description: "22 full-time salaried sales roles in Texas accepting customer-facing service backgrounds. Updated 2026-12-31."
+description: "22 full-time salaried sales roles in Texas accepting customer-facing service backgrounds. Updated 2027-01-01."
 ---
 
 # Salaried Service-to-Sales Jobs in Texas
 
-**22 live salaried openings in Texas. Updated 2026-12-31.**
+**22 live salaried openings in Texas. Updated 2027-01-01.**
 
 [More entry-level sales roles in Texas on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=TX&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

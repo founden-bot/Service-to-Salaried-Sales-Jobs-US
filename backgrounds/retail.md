@@ -1,11 +1,11 @@
 ---
 title: "Retail & Store Floor to Salaried Sales"
-description: "51 live full-time US salaried sales roles accepting retail backgrounds. Updated 2026-12-31."
+description: "51 live full-time US salaried sales roles accepting retail backgrounds. Updated 2027-01-01."
 ---
 
 # Retail & Store Floor to Salaried Sales
 
-**51 live salaried openings explicitly welcoming this background. Updated 2026-12-31.**
+**51 live salaried openings explicitly welcoming this background. Updated 2027-01-01.**
 
 Roles whose own postings explicitly welcome retail, store associate, showroom, or merchandising backgrounds.
 

@@ -2,14 +2,14 @@
  "site": "https://salesjobs.now",
  "page": "https://salesjobs.now/service-to-sales-jobs",
  "license": "CC BY 4.0, credit SalesJobs.Now",
- "read": "2026-12-31",
- "total_open": 1055,
- "employers": 487,
+ "read": "2027-01-01",
+ "total_open": 1053,
+ "employers": 486,
  "posted_band_usd": {
   "low": 67500,
   "median": 67500,
   "high": 67500,
-  "samples": 857
+  "samples": 855
  },
  "by_background": {
   "all": 240,
@@ -2495,6 +2495,31 @@
    "url": "https://salesjobs.now/jobs/internet-sales-specialist-ridenow-decatur-848f6a9d0b50"
   },
   {
+   "id": "79fafe1a-78c5-4d83-8fc3-208d095f5265",
+   "company": "Marriott International",
+   "company_slug": "marriott",
+   "title": "Senior Account Executive",
+   "place": "Lahaina, HI, United States",
+   "states": [
+    "HI"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$100,000-$133,000 per year",
+   "annual_low_usd": 100000,
+   "annual_high_usd": 133000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "2 years experience in the sales and marketing, guest services, front desk, or related professional area.",
+   "extra_requirement": "2-year university degree in business, marketing or hospitality",
+   "backgrounds": [
+    "hospitality"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/senior-account-executive-79fafe1a78c5"
+  },
+  {
    "id": "41e11c41-1b27-4452-ae75-caa18d1c23fd",
    "company": "Toast",
    "company_slug": "toast",
@@ -2693,31 +2718,6 @@
    ],
    "posted": "2026-12-21",
    "url": "https://salesjobs.now/jobs/account-manager-ii-650fc773dfcb"
-  },
-  {
-   "id": "79fafe1a-78c5-4d83-8fc3-208d095f5265",
-   "company": "Marriott International",
-   "company_slug": "marriott",
-   "title": "Senior Account Executive",
-   "place": "Lahaina, HI, United States",
-   "states": [
-    "HI"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "$100,000-$133,000 per year",
-   "annual_low_usd": 100000,
-   "annual_high_usd": 133000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "2 years experience in the sales and marketing, guest services, front desk, or related professional area.",
-   "extra_requirement": "2-year university degree in business, marketing or hospitality",
-   "backgrounds": [
-    "hospitality"
-   ],
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/senior-account-executive-79fafe1a78c5"
   },
   {
    "id": "847d3ddf-d3fe-4bfa-878f-773ee74b5f8e",
@@ -5630,31 +5630,6 @@
    "url": "https://salesjobs.now/jobs/account-manager-85d80331fa15"
   },
   {
-   "id": "aa5fd31f-7130-4261-91af-c0e258bba89e",
-   "company": "Renova One",
-   "company_slug": "renova-one",
-   "title": "Account Manager",
-   "place": "Jacksonville, FL, United States",
-   "states": [
-    "FL"
-   ],
-   "remote": false,
-   "setting": "after",
-   "pay_text": "$55000-$60000/yr",
-   "annual_low_usd": 55000,
-   "annual_high_usd": 60000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-30",
-   "url": "https://salesjobs.now/jobs/account-manager-aa5fd31f7130"
-  },
-  {
    "id": "cd6dfbd1-362c-4dac-87a9-3b0fa5c643a2",
    "company": "Samsara",
    "company_slug": "samsara",
@@ -5731,6 +5706,31 @@
    ],
    "posted": "2026-11-25",
    "url": "https://salesjobs.now/jobs/customer-business-manager-sales-business-operations-d9596133068f"
+  },
+  {
+   "id": "aa5fd31f-7130-4261-91af-c0e258bba89e",
+   "company": "Renova One",
+   "company_slug": "renova-one",
+   "title": "Account Manager",
+   "place": "Jacksonville, FL, United States",
+   "states": [
+    "FL"
+   ],
+   "remote": false,
+   "setting": "after",
+   "pay_text": "$55000-$60000/yr",
+   "annual_low_usd": 55000,
+   "annual_high_usd": 60000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://salesjobs.now/jobs/account-manager-aa5fd31f7130"
   },
   {
    "id": "2c6abd04-6379-4f54-8f7b-ac74ef1cc792",

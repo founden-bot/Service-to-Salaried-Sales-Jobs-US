@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Colorado"
-description: "6 full-time salaried sales roles in Colorado accepting customer-facing service backgrounds. Updated 2026-12-31."
+description: "6 full-time salaried sales roles in Colorado accepting customer-facing service backgrounds. Updated 2027-01-01."
 ---
 
 # Salaried Service-to-Sales Jobs in Colorado
 
-**6 live salaried openings in Colorado. Updated 2026-12-31.**
+**6 live salaried openings in Colorado. Updated 2027-01-01.**
 
 [More entry-level sales roles in Colorado on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=CO&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

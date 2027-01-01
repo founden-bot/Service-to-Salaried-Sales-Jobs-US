@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Maryland"
-description: "3 full-time salaried sales roles in Maryland accepting customer-facing service backgrounds. Updated 2026-12-31."
+description: "3 full-time salaried sales roles in Maryland accepting customer-facing service backgrounds. Updated 2027-01-01."
 ---
 
 # Salaried Service-to-Sales Jobs in Maryland
 
-**3 live salaried openings in Maryland. Updated 2026-12-31.**
+**3 live salaried openings in Maryland. Updated 2027-01-01.**
 
 [More entry-level sales roles in Maryland on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=MD&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

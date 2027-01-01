@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Missouri"
-description: "3 full-time salaried sales roles in Missouri accepting customer-facing service backgrounds. Updated 2026-12-31."
+description: "3 full-time salaried sales roles in Missouri accepting customer-facing service backgrounds. Updated 2027-01-01."
 ---
 
 # Salaried Service-to-Sales Jobs in Missouri
 
-**3 live salaried openings in Missouri. Updated 2026-12-31.**
+**3 live salaried openings in Missouri. Updated 2027-01-01.**
 
 [More entry-level sales roles in Missouri on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=MO&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 
