@@ -3,13 +3,13 @@
  "page": "https://salesjobs.now/service-to-sales-jobs",
  "license": "CC BY 4.0, credit SalesJobs.Now",
  "read": "2027-01-01",
- "total_open": 1053,
- "employers": 486,
+ "total_open": 1055,
+ "employers": 487,
  "posted_band_usd": {
-  "low": 67500,
-  "median": 67500,
-  "high": 67500,
-  "samples": 855
+  "low": 72900,
+  "median": 72900,
+  "high": 72900,
+  "samples": 854
  },
  "by_background": {
   "all": 240,
@@ -1286,29 +1286,29 @@
    "url": "https://salesjobs.now/jobs/business-development-representative-sales-apprenticeship-track-444c131a9a13?pay=base&fromBase=65000"
   },
   {
-   "id": "6bade141-60ef-48ec-b64e-50f6c5b4dae2",
-   "company": "YCharts",
-   "company_slug": "ycharts",
-   "title": "Customer Success Associate I",
-   "place": "Chicago, IL, United States",
+   "id": "eb3e56e8-40cc-43f6-8432-80c886cee3cd",
+   "company": "Spectrum (Charter Communications)",
+   "company_slug": "spectrum",
+   "title": "Senior Account Sales Representative",
+   "place": "College Point, New York, United States",
    "states": [
-    "IL"
+    "NY"
    ],
    "remote": false,
-   "setting": "after",
-   "pay_text": "$50,000-$60,000 per year",
-   "annual_low_usd": 50000,
-   "annual_high_usd": 60000,
+   "setting": "visits",
+   "pay_text": "$40,000 per year",
+   "annual_low_usd": 40000,
+   "annual_high_usd": 40000,
    "is_ote": false,
    "base_salary_quote": null,
-   "proof_kind": "no_sales_experience_required",
-   "proof_quote": "This is an entry level position that puts you on the frontlines of support - allowing you to dive in and learn the ins and outs of our platform and customers.",
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "1+ years of experience in sales or customer service",
    "extra_requirement": null,
    "backgrounds": [
     "customer-service"
    ],
    "posted": "2026-12-31",
-   "url": "https://salesjobs.now/jobs/customer-success-associate-i-6bade14160ef"
+   "url": "https://salesjobs.now/jobs/senior-account-sales-representative-eb3e56e840cc"
   },
   {
    "id": "24035de2-1648-4c06-87e3-d7a36ead31b7",
@@ -1334,31 +1334,6 @@
    ],
    "posted": "2026-12-30",
    "url": "https://salesjobs.now/jobs/sales-counselor-24035de21648"
-  },
-  {
-   "id": "c9b951b0-fe3e-4591-96bf-7762995a4ca8",
-   "company": "Everstory Partners",
-   "company_slug": "everstory-partners",
-   "title": "Sales Counselor",
-   "place": "London, WV, United States",
-   "states": [
-    "WV"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "$40000-$75000/yr",
-   "annual_low_usd": 40000,
-   "annual_high_usd": 75000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "One year of experience in sales, including outside sales, B2C sales, sales consulting, customer service",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-12-30",
-   "url": "https://salesjobs.now/jobs/sales-counselor-c9b951b0fe3e"
   },
   {
    "id": "b3c9363d-ea45-41fe-87ea-2f78c3ee0324",
@@ -2127,6 +2102,31 @@
    "url": "https://salesjobs.now/jobs/interventional-oncology-associate-sales-kansas-city-9f7ce7c6d12e"
   },
   {
+   "id": "cba80e9e-e897-493d-9c23-8bbf280d7514",
+   "company": "Everstory Partners",
+   "company_slug": "everstory-partners",
+   "title": "Sales Counselor",
+   "place": "Hebron, MD, United States",
+   "states": [
+    "MD"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$45000-$65000/yr",
+   "annual_low_usd": 45000,
+   "annual_high_usd": 65000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "customer service, business development, account management, or other relationship-based roles preferred.",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-24",
+   "url": "https://salesjobs.now/jobs/sales-counselor-cba80e9ee897"
+  },
+  {
    "id": "7e999cbe-0393-446d-9db5-8b78dc0027cf",
    "company": "Ingram Micro",
    "company_slug": "ingram-micro",
@@ -2495,31 +2495,6 @@
    "url": "https://salesjobs.now/jobs/internet-sales-specialist-ridenow-decatur-848f6a9d0b50"
   },
   {
-   "id": "79fafe1a-78c5-4d83-8fc3-208d095f5265",
-   "company": "Marriott International",
-   "company_slug": "marriott",
-   "title": "Senior Account Executive",
-   "place": "Lahaina, HI, United States",
-   "states": [
-    "HI"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "$100,000-$133,000 per year",
-   "annual_low_usd": 100000,
-   "annual_high_usd": 133000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "2 years experience in the sales and marketing, guest services, front desk, or related professional area.",
-   "extra_requirement": "2-year university degree in business, marketing or hospitality",
-   "backgrounds": [
-    "hospitality"
-   ],
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/senior-account-executive-79fafe1a78c5"
-  },
-  {
    "id": "41e11c41-1b27-4452-ae75-caa18d1c23fd",
    "company": "Toast",
    "company_slug": "toast",
@@ -2718,6 +2693,31 @@
    ],
    "posted": "2026-12-21",
    "url": "https://salesjobs.now/jobs/account-manager-ii-650fc773dfcb"
+  },
+  {
+   "id": "79fafe1a-78c5-4d83-8fc3-208d095f5265",
+   "company": "Marriott International",
+   "company_slug": "marriott",
+   "title": "Senior Account Executive",
+   "place": "Lahaina, HI, United States",
+   "states": [
+    "HI"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$100,000-$133,000 per year",
+   "annual_low_usd": 100000,
+   "annual_high_usd": 133000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "2 years experience in the sales and marketing, guest services, front desk, or related professional area.",
+   "extra_requirement": "2-year university degree in business, marketing or hospitality",
+   "backgrounds": [
+    "hospitality"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/senior-account-executive-79fafe1a78c5"
   },
   {
    "id": "847d3ddf-d3fe-4bfa-878f-773ee74b5f8e",
@@ -2971,31 +2971,6 @@
    ],
    "posted": "2026-12-18",
    "url": "https://salesjobs.now/jobs/sales-account-manager-prime-video-us-lcs-b02134054c45"
-  },
-  {
-   "id": "eb3e56e8-40cc-43f6-8432-80c886cee3cd",
-   "company": "Spectrum (Charter Communications)",
-   "company_slug": "spectrum",
-   "title": "Senior Account Sales Representative",
-   "place": "College Point, New York, United States",
-   "states": [
-    "NY"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "$40,000 per year",
-   "annual_low_usd": 40000,
-   "annual_high_usd": 40000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "1+ years of experience in sales or customer service",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-12-18",
-   "url": "https://salesjobs.now/jobs/senior-account-sales-representative-eb3e56e840cc"
   },
   {
    "id": "f79220fd-1671-4ea8-9ee4-200e674366e6",
@@ -3775,31 +3750,6 @@
    "url": "https://salesjobs.now/jobs/everhealth-sales-development-representative-hybrid-denver-co-or-woburn-ma-d2f59701dc35"
   },
   {
-   "id": "6446fadc-e10f-4f77-bbc4-47e01333ceeb",
-   "company": "Marriott International",
-   "company_slug": "marriott",
-   "title": "Senior Account Executive (Remote)",
-   "place": "Remote (US)",
-   "states": [
-    "HI"
-   ],
-   "remote": true,
-   "setting": "visits",
-   "pay_text": "$98,000-$129,000 per year",
-   "annual_low_usd": 98000,
-   "annual_high_usd": 129000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "2 years experience in the sales and marketing, guest services, front desk, or related professional area.",
-   "extra_requirement": "2-year university degree in business, marketing or hospitality",
-   "backgrounds": [
-    "hospitality"
-   ],
-   "posted": "2026-12-15",
-   "url": "https://salesjobs.now/jobs/senior-account-executive-remote-6446fadce10f"
-  },
-  {
    "id": "707c98c0-010d-4798-9366-9bbf86e1e28b",
    "company": "Bland AI",
    "company_slug": "bland-ai",
@@ -3875,6 +3825,31 @@
    ],
    "posted": "2026-12-15",
    "url": "https://salesjobs.now/jobs/account-sales-manager-4fced23f066f"
+  },
+  {
+   "id": "6446fadc-e10f-4f77-bbc4-47e01333ceeb",
+   "company": "Marriott International",
+   "company_slug": "marriott",
+   "title": "Senior Account Executive (Remote)",
+   "place": "Remote (US)",
+   "states": [
+    "HI"
+   ],
+   "remote": true,
+   "setting": "visits",
+   "pay_text": "$98,000-$129,000 per year",
+   "annual_low_usd": 98000,
+   "annual_high_usd": 129000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "2 years experience in the sales and marketing, guest services, front desk, or related professional area.",
+   "extra_requirement": "2-year university degree in business, marketing or hospitality",
+   "backgrounds": [
+    "hospitality"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://salesjobs.now/jobs/senior-account-executive-remote-6446fadce10f"
   },
   {
    "id": "674d580e-ceb4-470b-8e30-c97235ac4b6b",
@@ -4477,31 +4452,6 @@
    "url": "https://salesjobs.now/jobs/outside-sales-representative-1500bc7b5d3c"
   },
   {
-   "id": "7d66fc97-8804-4b1f-93b3-b20e37e26a4c",
-   "company": "Marriott International",
-   "company_slug": "marriott",
-   "title": "Dual Sales Executive (HSO)",
-   "place": "Chicago, IL, United States",
-   "states": [
-    "IL"
-   ],
-   "remote": false,
-   "setting": "phone",
-   "pay_text": "$70,000-$92,000 per year",
-   "annual_low_usd": 70000,
-   "annual_high_usd": 92000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "2 years experience in the sales and marketing, guest services, front desk, or related professional area.",
-   "extra_requirement": "2-year or 4-year college degree in business, marketing, or hospitality",
-   "backgrounds": [
-    "hospitality"
-   ],
-   "posted": "2026-12-09",
-   "url": "https://salesjobs.now/jobs/dual-sales-executive-hso-7d66fc978804"
-  },
-  {
    "id": "284fa05f-9a6b-4d23-8828-9ee70462d315",
    "company": "Genuine Parts Company",
    "company_slug": "alliance-automotive-group",
@@ -4575,6 +4525,31 @@
    ],
    "posted": "2026-12-09",
    "url": "https://salesjobs.now/jobs/solutions-engineer-6c83e6d556d6"
+  },
+  {
+   "id": "7d66fc97-8804-4b1f-93b3-b20e37e26a4c",
+   "company": "Marriott International",
+   "company_slug": "marriott",
+   "title": "Dual Sales Executive (HSO)",
+   "place": "Chicago, IL, United States",
+   "states": [
+    "IL"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$70,000-$92,000 per year",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 92000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "2 years experience in the sales and marketing, guest services, front desk, or related professional area.",
+   "extra_requirement": "2-year or 4-year college degree in business, marketing, or hospitality",
+   "backgrounds": [
+    "hospitality"
+   ],
+   "posted": "2026-12-09",
+   "url": "https://salesjobs.now/jobs/dual-sales-executive-hso-7d66fc978804"
   },
   {
    "id": "cff99f50-9056-4a75-9683-6ac7e5edcf84",
@@ -5630,6 +5605,31 @@
    "url": "https://salesjobs.now/jobs/account-manager-85d80331fa15"
   },
   {
+   "id": "aa5fd31f-7130-4261-91af-c0e258bba89e",
+   "company": "Renova One",
+   "company_slug": "renova-one",
+   "title": "Account Manager",
+   "place": "Jacksonville, FL, United States",
+   "states": [
+    "FL"
+   ],
+   "remote": false,
+   "setting": "after",
+   "pay_text": "$55000-$60000/yr",
+   "annual_low_usd": 55000,
+   "annual_high_usd": 60000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://salesjobs.now/jobs/account-manager-aa5fd31f7130"
+  },
+  {
    "id": "cd6dfbd1-362c-4dac-87a9-3b0fa5c643a2",
    "company": "Samsara",
    "company_slug": "samsara",
@@ -5706,31 +5706,6 @@
    ],
    "posted": "2026-11-25",
    "url": "https://salesjobs.now/jobs/customer-business-manager-sales-business-operations-d9596133068f"
-  },
-  {
-   "id": "aa5fd31f-7130-4261-91af-c0e258bba89e",
-   "company": "Renova One",
-   "company_slug": "renova-one",
-   "title": "Account Manager",
-   "place": "Jacksonville, FL, United States",
-   "states": [
-    "FL"
-   ],
-   "remote": false,
-   "setting": "after",
-   "pay_text": "$55000-$60000/yr",
-   "annual_low_usd": 55000,
-   "annual_high_usd": 60000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://salesjobs.now/jobs/account-manager-aa5fd31f7130"
   },
   {
    "id": "2c6abd04-6379-4f54-8f7b-ac74ef1cc792",
@@ -6052,6 +6027,31 @@
    ],
    "posted": "2026-11-19",
    "url": "https://salesjobs.now/jobs/associate-sales-representative-orange-county-ca-denver-co-95aad08af1f4"
+  },
+  {
+   "id": "178a9c6e-3b07-437e-965a-553797b5f55e",
+   "company": "Zenoti",
+   "company_slug": "zenoti",
+   "title": "Senior Customer Success Manager",
+   "place": "Seattle, Washington, United States",
+   "states": [
+    "WA"
+   ],
+   "remote": false,
+   "setting": "after",
+   "pay_text": "$90,000-$100,000 per year",
+   "annual_low_usd": 90000,
+   "annual_high_usd": 100000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Experience in a SaaS, technology, or customer-facing role.",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-11-18",
+   "url": "https://salesjobs.now/jobs/senior-customer-success-manager-178a9c6e3b07"
   }
  ]
 }

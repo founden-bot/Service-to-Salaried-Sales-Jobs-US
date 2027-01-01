@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Washington"
-description: "8 full-time salaried sales roles in Washington accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "9 full-time salaried sales roles in Washington accepting customer-facing service backgrounds. Updated 2027-01-01."
 ---
 
 # Salaried Service-to-Sales Jobs in Washington
 
-**8 live salaried openings in Washington. Updated 2027-01-01.**
+**9 live salaried openings in Washington. Updated 2027-01-01.**
 
 [More entry-level sales roles in Washington on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=WA&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 
@@ -19,3 +19,4 @@ description: "8 full-time salaried sales roles in Washington accepting customer-
 | Fikes | [Account Management & Inside Sales Representative](https://salesjobs.now/jobs/account-management-inside-sales-representative-ebadf4a4aca2?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Previous experience in sales, account management, customer service, or business development preferred." | Federal Way, WA | $60,000 per year |
 | Sunbelt Rentals | [Sales Representative](https://salesjobs.now/jobs/sales-representative-24d9049d6410?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Related experience may include: Account Manager, Rental Sales, Parts Sales, Service Manager, Customer Service Representative" (Also asks: 4-year college degree in related field (or 3-4 years sales)) | Ridgefield, WA, United States | $40,000-$50,000 per year |
 | Samsara | [Customer Success Manager, Scale](https://salesjobs.now/jobs/customer-success-manager-scale-cd6dfbd1362c?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "2 – 4+ years of experience in a customer success, account management, sales, or strategic consulting role." (Also asks: Bachelor's degree from a 4-year institution) | Remote (US) | $72,887.5-$110,250 per year |
+| Zenoti | [Senior Customer Success Manager](https://salesjobs.now/jobs/senior-customer-success-manager-178a9c6e3b07?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Experience in a SaaS, technology, or customer-facing role." | Seattle, Washington, United States | $90,000-$100,000 per year |
