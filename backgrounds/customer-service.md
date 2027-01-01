@@ -9,7 +9,7 @@ description: "218 live full-time US salaried sales roles accepting customer serv
 
 Roles whose own postings explicitly welcome customer service, support, call center, or client-service backgrounds.
 
-[Explore live openings & pay comparison on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?from=customer-service&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
+[Explore live openings & pay comparison on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?from=customer-service&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [US openings accepting your prior work by state](https://salesjobs.now/sales-jobs-from-other-work?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=transferable_work#work=service) | [All salaried service-to-sales jobs](../README.md)
 
 | Company | Role & Verbatim Posting Proof | Location | Posted Annual Pay |
 |---|---|---|---|
