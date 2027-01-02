@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Florida"
-description: "16 full-time salaried sales roles in Florida accepting customer-facing service backgrounds. Updated 2027-01-02."
+description: "15 full-time salaried sales roles in Florida accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Salaried Service-to-Sales Jobs in Florida
 
-**16 live salaried openings in Florida. Updated 2027-01-02.**
+**15 live salaried openings in Florida. Updated 2027-01-02.**
 
 [More entry-level sales roles in Florida on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=FL&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 
@@ -26,4 +26,3 @@ description: "16 full-time salaried sales roles in Florida accepting customer-fa
 | Hub Group | [Brokerage Sales Representative](https://salesjobs.now/jobs/brokerage-sales-representative-3cbb058f8018?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Preferred 1+ year of B2B sales, retail sales or service experience: Interacting with consumers recommending products or services" | Tampa, FL, United States | up to $46,400/ year |
 | Hub Group | [Brokerage Sales Representative](https://salesjobs.now/jobs/brokerage-sales-representative-20c441d73848?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Preferred 1+ year of B2B sales, retail sales or service experience: Interacting with consumers recommending products or services" | Tampa, FL +3 more | up to $46,400/ year |
 | Renova One | [Account Manager](https://salesjobs.now/jobs/account-manager-aa5fd31f7130?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required" | Jacksonville, FL, United States | $55000-$60000/yr |
-| 3MG Roofing & Solar | [Outside Sales Representative - Roofing](https://salesjobs.now/jobs/outside-sales-representative-roofing-d08e929b2008?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Prior sales or customer service experience preferred" | Daytona Beach, FL, United States | up to $100,000–$200,000 per year |

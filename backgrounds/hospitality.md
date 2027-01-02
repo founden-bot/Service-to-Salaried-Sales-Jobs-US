@@ -1,11 +1,11 @@
 ---
 title: "Hospitality, Restaurant & Hotel to Salaried Sales"
-description: "40 live full-time US salaried sales roles accepting hospitality backgrounds. Updated 2027-01-02."
+description: "41 live full-time US salaried sales roles accepting hospitality backgrounds. Updated 2027-01-02."
 ---
 
 # Hospitality, Restaurant & Hotel to Salaried Sales
 
-**40 live salaried openings explicitly welcoming this background. Updated 2027-01-02.**
+**41 live salaried openings explicitly welcoming this background. Updated 2027-01-02.**
 
 Roles whose own postings explicitly welcome hospitality, restaurant, bar, hotel, or event experience.
 
@@ -13,6 +13,7 @@ Roles whose own postings explicitly welcome hospitality, restaurant, bar, hotel,
 
 | Company | Role & Verbatim Posting Proof | Location | Posted Annual Pay |
 |---|---|---|---|
+| HEI Hotels & Resorts | [Group Sales Manager](https://salesjobs.now/jobs/group-sales-manager-c05ddc87f76e?pay=base&fromBase=50000&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "At least 1 year of experience in the hospitality industry, with hotel sales or group sales experience strongly preferred." (Also asks: At least one year of hospitality industry experience) | Cleveland, OH, United States | $50,000 - $60,000 per year |
 | Ameriprise Financial | [Financial Advisor in Training](https://salesjobs.now/jobs/financial-advisor-in-training-d775060d83bd?pay=base&fromBase=55000&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Experience in sales, business development, customer service, hospitality, athletics, military service, or other client-facing roles" | Las Vegas, Nevada, United States of America | $55,000 / year |
 | Crunchtime | [Atlanta Hiring Event: Business Development Representative](https://salesjobs.now/jobs/atlanta-hiring-event-business-development-representative-c644a9f76d55?pay=base&fromBase=45000&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "6–12+ months of experience in professional sales, sales internships, sports marketing/ticket sales, retail, customer-facing roles" (Also asks: A bachelor's degree, or 6, 12 months of experience) | Atlanta, Georgia, United States | $45,000-$55,000 per year |
 | Meltwater | [Sales Consultant](https://salesjobs.now/jobs/sales-consultant-ca8378ffb9ed?pay=base&fromBase=54000&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_No sales experience required:_ "Prior sales, internship, customer-facing, hospitality, retail, or related experience is helpful but not required." | Remote (US) | $54,000-$59,000 per year |

@@ -3,21 +3,96 @@
  "page": "https://salesjobs.now/service-to-sales-jobs",
  "license": "CC BY 4.0, credit SalesJobs.Now",
  "read": "2027-01-02",
- "total_open": 1056,
- "employers": 486,
+ "total_open": 1054,
+ "employers": 500,
  "posted_band_usd": {
-  "low": 83600,
-  "median": 83600,
-  "high": 83600,
-  "samples": 856
+  "low": 69000,
+  "median": 69000,
+  "high": 69000,
+  "samples": 862
  },
  "by_background": {
   "all": 240,
-  "hospitality": 40,
-  "retail": 51,
-  "customer-service": 218
+  "hospitality": 41,
+  "retail": 53,
+  "customer-service": 217
  },
  "jobs": [
+  {
+   "id": "85e1e4f0-52d7-4f95-a570-d957430b71d4",
+   "company": "Esri",
+   "company_slug": "esri",
+   "title": "Account Manager - Commercial",
+   "place": "Philadelphia, PA, United States",
+   "states": [
+    "PA"
+   ],
+   "remote": false,
+   "setting": "after",
+   "pay_text": "$70,304-$131,040 per year",
+   "annual_low_usd": 70304,
+   "annual_high_usd": 131040,
+   "is_ote": false,
+   "base_salary_quote": "base salary range is\n\n$70,304 - $131,040",
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "1+ years of experience in enterprise sales, account management, consulting, or a customer-facing role focused on solving business challenges",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/account-manager-commercial-85e1e4f052d7?pay=base&fromBase=70304"
+  },
+  {
+   "id": "3f369841-3c0a-4d06-97ea-9f92ffa42456",
+   "company": "HCSC",
+   "company_slug": "hcsc",
+   "title": "Early Careers New Grad - Sales/Account Associate (Chicago, Downers Grove)",
+   "place": "Chicago, IL, United States",
+   "states": [
+    "IL"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$40,500-$72,500 per year",
+   "annual_low_usd": 40500,
+   "annual_high_usd": 72500,
+   "is_ote": false,
+   "base_salary_quote": "Base Pay Range\n\n$40,500.00 - $72,500.00",
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "A six-month enterprise development experience designed to support the transition from school to the workplace.",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/early-careers-new-grad-sales-account-associate-chicago-downers-grove-3f3698413c0a?pay=base&fromBase=40500"
+  },
+  {
+   "id": "c05ddc87-f76e-4da2-a947-603b1690c82e",
+   "company": "HEI Hotels & Resorts",
+   "company_slug": "hei-hotels-and-resorts",
+   "title": "Group Sales Manager",
+   "place": "Cleveland, OH, United States",
+   "states": [
+    "OH"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$50,000 - $60,000 per year",
+   "annual_low_usd": 50000,
+   "annual_high_usd": 60000,
+   "is_ote": false,
+   "base_salary_quote": "Base salary of $50,000 - $60,000",
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "At least 1 year of experience in the hospitality industry, with hotel sales or group sales experience strongly preferred.",
+   "extra_requirement": "At least one year of hospitality industry experience",
+   "backgrounds": [
+    "hospitality"
+   ],
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/group-sales-manager-c05ddc87f76e?pay=base&fromBase=50000"
+  },
   {
    "id": "6e260844-6486-46f3-b727-468a8de5e4bb",
    "company": "Air Charter Service",
@@ -173,6 +248,32 @@
    "url": "https://salesjobs.now/jobs/atlanta-hiring-event-business-development-representative-c644a9f76d55?pay=base&fromBase=45000"
   },
   {
+   "id": "1c962030-2257-4d73-b90c-363f4c54d153",
+   "company": "Novo Nordisk",
+   "company_slug": "novo-nordisk",
+   "title": "Pharma Field Sales - Cardiometabolic Care Specialist, Virtual - Ohio River South",
+   "place": "Columbus, OH, United States",
+   "states": [
+    "OH"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$67,000-$82,000 per year",
+   "annual_low_usd": 67000,
+   "annual_high_usd": 82000,
+   "is_ote": false,
+   "base_salary_quote": "base compensation range for this position is $67,000 to $82,000",
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Previous experience in retail, non-retail/inside sales or customer service experience preferred",
+   "extra_requirement": null,
+   "backgrounds": [
+    "retail",
+    "customer-service"
+   ],
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/pharma-field-sales-cardiometabolic-care-specialist-virtual-ohio-river-south-1c9620302257?pay=base&fromBase=67000"
+  },
+  {
    "id": "55661484-3d92-4c9a-8802-9fac7ee465b3",
    "company": "Mobility Global",
    "company_slug": "mobility-global",
@@ -249,6 +350,32 @@
    ],
    "posted": "2026-12-17",
    "url": "https://salesjobs.now/jobs/sales-consultant-ca8378ffb9ed?pay=base&fromBase=54000"
+  },
+  {
+   "id": "24ae9edd-65f7-4c98-80bc-08b3c65eb311",
+   "company": "Novo Nordisk",
+   "company_slug": "novo-nordisk",
+   "title": "Pharma Field Sales - Cardiometabolic Care Specialist I, Virtual - Capital West",
+   "place": "Baltimore, MD, United States",
+   "states": [
+    "MD"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$67,000-$82,000 per year",
+   "annual_low_usd": 67000,
+   "annual_high_usd": 82000,
+   "is_ote": false,
+   "base_salary_quote": "base compensation range for this position is $67,000 to $82,000",
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Previous experience in retail, non-retail/inside sales or customer service experience preferred",
+   "extra_requirement": null,
+   "backgrounds": [
+    "retail",
+    "customer-service"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://salesjobs.now/jobs/pharma-field-sales-cardiometabolic-care-specialist-i-virtual-capital-west-24ae9edd65f7?pay=base&fromBase=67000"
   },
   {
    "id": "fa9de8a3-756e-4358-b3c6-1a1a680b0b24",
@@ -1286,6 +1413,104 @@
    "url": "https://salesjobs.now/jobs/business-development-representative-sales-apprenticeship-track-444c131a9a13?pay=base&fromBase=65000"
   },
   {
+   "id": "4dfc442a-25c8-4e60-a38a-6b575f138a2f",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Field Enablement Specialist | Housing",
+   "place": "Remote (US)",
+   "states": [],
+   "remote": true,
+   "setting": "visits",
+   "pay_text": "$70,000-$110,000 per year",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 110000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "2+ years of experience in a customer-facing training, coaching, implementation, or consultant role.",
+   "extra_requirement": "Bilingual in Spanish",
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/field-enablement-specialist-housing-4dfc442a25c8"
+  },
+  {
+   "id": "b6df475f-db86-4866-b88e-e62bed310740",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Field Enablement Specialist (Bilingual Spanish Speaking)",
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$70,000-$110,000 per year",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 110000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "2+ years of experience in a customer-facing training, coaching, implementation, or consultant role.",
+   "extra_requirement": "Bilingual in Spanish",
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/field-enablement-specialist-bilingual-spanish-speaking-b6df475fdb86"
+  },
+  {
+   "id": "d21a96fc-dfe8-467f-be0a-3bf324788e97",
+   "company": "EquipmentShare",
+   "company_slug": "equipmentshare",
+   "title": "Sales Development Associate",
+   "place": "Phoenix, AZ (Advanced Solutions)",
+   "states": [
+    "AZ"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$60,000–$65,000/yr",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 65000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "1-3 years of experience in sales, customer service, or construction-related industries preferred.",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/sales-development-associate-d21a96fcdfe8"
+  },
+  {
+   "id": "6bade141-60ef-48ec-b64e-50f6c5b4dae2",
+   "company": "YCharts",
+   "company_slug": "ycharts",
+   "title": "Customer Success Associate I",
+   "place": "Chicago, IL, United States",
+   "states": [
+    "IL"
+   ],
+   "remote": false,
+   "setting": "after",
+   "pay_text": "$50,000-$60,000 per year",
+   "annual_low_usd": 50000,
+   "annual_high_usd": 60000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "This is an entry level position that puts you on the frontlines of support - allowing you to dive in and learn the ins and outs of our platform and customers.",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/customer-success-associate-i-6bade14160ef"
+  },
+  {
    "id": "eb3e56e8-40cc-43f6-8432-80c886cee3cd",
    "company": "Spectrum (Charter Communications)",
    "company_slug": "spectrum",
@@ -1311,6 +1536,56 @@
    "url": "https://salesjobs.now/jobs/senior-account-sales-representative-eb3e56e840cc"
   },
   {
+   "id": "f0a9ada6-88dc-489b-916e-c7aa594d5314",
+   "company": "Hilb Group",
+   "company_slug": "hilb-group",
+   "title": "Associate Account Manager - Commercial Lines",
+   "place": "Hyannis, MA, United States",
+   "states": [
+    "MA"
+   ],
+   "remote": false,
+   "setting": "after",
+   "pay_text": "$60,000.00/yr",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 60000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "0–2 years of experience in insurance, customer service, or administrative support",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/associate-account-manager-commercial-lines-f0a9ada688dc"
+  },
+  {
+   "id": "bff3a35f-cb5d-4a68-aa3d-15a15a166884",
+   "company": "Patriot Growth Insurance Services",
+   "company_slug": "patriot-growth-insurance-services",
+   "title": "Commercial Lines Account Manager",
+   "place": "Cheshire, CT, United States",
+   "states": [
+    "CT"
+   ],
+   "remote": false,
+   "setting": "after",
+   "pay_text": "$70,000-$80,000 per year",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 80000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "1–3 years of experience in sales, account management, or customer service.",
+   "extra_requirement": "Property and casualty insurance industry experience",
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/commercial-lines-account-manager-bff3a35fcb5d"
+  },
+  {
    "id": "24035de2-1648-4c06-87e3-d7a36ead31b7",
    "company": "Everstory Partners",
    "company_slug": "everstory-partners",
@@ -1334,6 +1609,31 @@
    ],
    "posted": "2026-12-30",
    "url": "https://salesjobs.now/jobs/sales-counselor-24035de21648"
+  },
+  {
+   "id": "6dcbdd17-c1eb-45ac-8344-ac162880e5d1",
+   "company": "Republic Services",
+   "company_slug": "republic-services",
+   "title": "ES Territory Executive I",
+   "place": "Brooklyn, NY, USA",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$79,900-$109,900 per year",
+   "annual_low_usd": 79900,
+   "annual_high_usd": 109900,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "0 - 2 years of experience in a sales, account management, or customer facing role.",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/es-territory-executive-i-6dcbdd17c1eb"
   },
   {
    "id": "b3c9363d-ea45-41fe-87ea-2f78c3ee0324",
@@ -1388,57 +1688,6 @@
    ],
    "posted": "2026-12-29",
    "url": "https://salesjobs.now/jobs/sales-representative-4f2db59b87ca"
-  },
-  {
-   "id": "a1584d35-bdf7-4fe4-8270-ab798092362b",
-   "company": "New York Life",
-   "company_slug": "new-york-life",
-   "title": "New Business Service Representative",
-   "place": "Bridgewater, Massachusetts +4 more",
-   "states": [
-    "MA",
-    "RI"
-   ],
-   "remote": false,
-   "setting": "phone",
-   "pay_text": "$43,000-$50,000 per year",
-   "annual_low_usd": 43000,
-   "annual_high_usd": 50000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "The ideal candidate should have 2 or more years of customer service and administrative experience",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-12-29",
-   "url": "https://salesjobs.now/jobs/new-business-service-representative-a1584d35bdf7"
-  },
-  {
-   "id": "9c168fc4-6909-4edb-9930-8c8159d1fb47",
-   "company": "New York Life",
-   "company_slug": "new-york-life",
-   "title": "New Business Service Representative",
-   "place": "Waltham, Massachusetts, United States",
-   "states": [
-    "MA"
-   ],
-   "remote": false,
-   "setting": "phone",
-   "pay_text": "$45,000-$53,000 per year",
-   "annual_low_usd": 45000,
-   "annual_high_usd": 53000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "The ideal candidate should have 2 or more years of customer service and administrative experience",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-12-29",
-   "url": "https://salesjobs.now/jobs/new-business-service-representative-9c168fc46909"
   },
   {
    "id": "2ae0eff0-de3e-4391-a71f-0234bb1a71f8",
@@ -1520,6 +1769,31 @@
    ],
    "posted": "2026-12-29",
    "url": "https://salesjobs.now/jobs/commercial-energy-consultant-new-york-ny-d4564f12e714"
+  },
+  {
+   "id": "db0792ea-7e85-4960-bfc1-d73fc80dc5da",
+   "company": "Sunbelt Rentals",
+   "company_slug": "sunbelt-rentals",
+   "title": "Outside Sales Representative",
+   "place": "Elkhart, IN, United States",
+   "states": [
+    "IN"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$40,000-$50,000 per year",
+   "annual_low_usd": 40000,
+   "annual_high_usd": 50000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Related experience may include: Account Manager, Rental Sales, Parts Sales, Service Manager, Customer Service Representative",
+   "extra_requirement": "4-year college degree",
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/outside-sales-representative-db0792ea7e85"
   },
   {
    "id": "eafe652f-6f7c-4aef-9f64-93d68c43f3cf",
@@ -1876,31 +2150,6 @@
    "url": "https://salesjobs.now/jobs/inside-sales-representative-bfd42d365df3"
   },
   {
-   "id": "130a9eb0-f845-44e7-994f-8fb8c316dd8e",
-   "company": "Encon Heating & AC",
-   "company_slug": "encon-heating-and-ac",
-   "title": "Start Your Sales Career – Commercial HVAC Maintenance Sales Representative",
-   "place": "Stratford, CT, United States",
-   "states": [
-    "CT"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "$60,000-$80,000 per year",
-   "annual_low_usd": 60000,
-   "annual_high_usd": 80000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Recent grad with demonstrated interest or experience in sales - internships, SDR/BDR roles, retail or commission-based sales jobs",
-   "extra_requirement": "Recent graduate",
-   "backgrounds": [
-    "retail"
-   ],
-   "posted": "2026-12-25",
-   "url": "https://salesjobs.now/jobs/start-your-sales-career-commercial-hvac-maintenance-sales-representative-130a9eb0f845"
-  },
-  {
    "id": "1cb43ee8-7056-4ad6-9d1d-f9ab9ff79bfd",
    "company": "Air Charter Service",
    "company_slug": "air-charter-service",
@@ -1924,6 +2173,31 @@
    ],
    "posted": "2026-12-24",
    "url": "https://salesjobs.now/jobs/entry-level-commercial-jet-charter-sales-consultant-long-island-1cb43ee87056"
+  },
+  {
+   "id": "130a9eb0-f845-44e7-994f-8fb8c316dd8e",
+   "company": "Encon Heating & AC",
+   "company_slug": "encon-heating-and-ac",
+   "title": "Start Your Sales Career – Commercial HVAC Maintenance Sales Representative",
+   "place": "Stratford, CT, United States",
+   "states": [
+    "CT"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$60,000-$80,000 per year",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 80000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Recent grad with demonstrated interest or experience in sales - internships, SDR/BDR roles, retail or commission-based sales jobs",
+   "extra_requirement": "Recent graduate",
+   "backgrounds": [
+    "retail"
+   ],
+   "posted": "2026-12-24",
+   "url": "https://salesjobs.now/jobs/start-your-sales-career-commercial-hvac-maintenance-sales-representative-130a9eb0f845"
   },
   {
    "id": "1fc1d166-e678-4528-b5dd-5d68db0bbfcd",
@@ -2198,6 +2472,56 @@
    ],
    "posted": "2026-12-23",
    "url": "https://salesjobs.now/jobs/best-technical-sales-trainee-fire-san-francisco-ca-a253d1db6e2c"
+  },
+  {
+   "id": "aa525e20-6ee3-47db-aa8a-d4c5636f72c6",
+   "company": "Goodyear",
+   "company_slug": "goodyear-tire-and-rubber",
+   "title": "Sales Specialist",
+   "place": "US CA Home Office",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$80,408-$149,327 per year",
+   "annual_low_usd": 80408,
+   "annual_high_usd": 149327,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "0–3 years of progressive experience in sales, account management, strategic product support, or sales support, or completion of a sales development program.",
+   "extra_requirement": "Bachelor's degree, or 5+ years of experience in lieu",
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-23",
+   "url": "https://salesjobs.now/jobs/sales-specialist-aa525e206ee3"
+  },
+  {
+   "id": "b5f6eda1-7532-4909-b9f4-9528095899d3",
+   "company": "Goodyear",
+   "company_slug": "goodyear-tire-and-rubber",
+   "title": "Sales Specialist",
+   "place": "US IL Home Office",
+   "states": [
+    "IL"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$80,408-$149,327 per year",
+   "annual_low_usd": 80408,
+   "annual_high_usd": 149327,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "0–3 years of progressive experience in sales, account management, strategic product support, or sales support, or completion of a sales development program.",
+   "extra_requirement": "Bachelor's degree, or 5+ years of experience in lieu",
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-23",
+   "url": "https://salesjobs.now/jobs/sales-specialist-b5f6eda17532"
   },
   {
    "id": "d889dcff-2c1a-4af2-9595-fc6855ab4e89",
@@ -3750,6 +4074,31 @@
    "url": "https://salesjobs.now/jobs/everhealth-sales-development-representative-hybrid-denver-co-or-woburn-ma-d2f59701dc35"
   },
   {
+   "id": "6446fadc-e10f-4f77-bbc4-47e01333ceeb",
+   "company": "Marriott International",
+   "company_slug": "marriott",
+   "title": "Senior Account Executive (Remote)",
+   "place": "Remote (US)",
+   "states": [
+    "HI"
+   ],
+   "remote": true,
+   "setting": "visits",
+   "pay_text": "$98,000-$129,000 per year",
+   "annual_low_usd": 98000,
+   "annual_high_usd": 129000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "2 years experience in the sales and marketing, guest services, front desk, or related professional area.",
+   "extra_requirement": "2-year university degree in business, marketing or hospitality",
+   "backgrounds": [
+    "hospitality"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://salesjobs.now/jobs/senior-account-executive-remote-6446fadce10f"
+  },
+  {
    "id": "707c98c0-010d-4798-9366-9bbf86e1e28b",
    "company": "Bland AI",
    "company_slug": "bland-ai",
@@ -3825,31 +4174,6 @@
    ],
    "posted": "2026-12-15",
    "url": "https://salesjobs.now/jobs/account-sales-manager-4fced23f066f"
-  },
-  {
-   "id": "6446fadc-e10f-4f77-bbc4-47e01333ceeb",
-   "company": "Marriott International",
-   "company_slug": "marriott",
-   "title": "Senior Account Executive (Remote)",
-   "place": "Remote (US)",
-   "states": [
-    "HI"
-   ],
-   "remote": true,
-   "setting": "visits",
-   "pay_text": "$98,000-$129,000 per year",
-   "annual_low_usd": 98000,
-   "annual_high_usd": 129000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "2 years experience in the sales and marketing, guest services, front desk, or related professional area.",
-   "extra_requirement": "2-year university degree in business, marketing or hospitality",
-   "backgrounds": [
-    "hospitality"
-   ],
-   "posted": "2026-12-15",
-   "url": "https://salesjobs.now/jobs/senior-account-executive-remote-6446fadce10f"
   },
   {
    "id": "674d580e-ceb4-470b-8e30-c97235ac4b6b",
@@ -4098,6 +4422,31 @@
    ],
    "posted": "2026-12-14",
    "url": "https://salesjobs.now/jobs/account-manager-inside-sales-representative-e09f6accf78c"
+  },
+  {
+   "id": "f2802bea-641a-4ac8-998f-506b0efb23b0",
+   "company": "Republic Services",
+   "company_slug": "republic-services",
+   "title": "ES Account Executive I",
+   "place": "San Jose, CA, USA",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$72,600-$99,900 per year",
+   "annual_low_usd": 72600,
+   "annual_high_usd": 99900,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "0 - 2 years of experience in a sales, account management, or customer facing role",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-14",
+   "url": "https://salesjobs.now/jobs/es-account-executive-i-f2802bea641a"
   },
   {
    "id": "68ce21e6-f53c-41db-8203-b55cd9abb4df",
@@ -4400,31 +4749,6 @@
    ],
    "posted": "2026-12-10",
    "url": "https://salesjobs.now/jobs/best-technical-sales-trainee-hvac-controls-colorado-springs-co-c78eaca0b378"
-  },
-  {
-   "id": "ce7fd482-dc50-403a-98fc-ac51c4bf20df",
-   "company": "Sunbelt Rentals",
-   "company_slug": "sunbelt-rentals",
-   "title": "Outside Sales Representative",
-   "place": "Long Beach, CA, United States",
-   "states": [
-    "CA"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "$40,000-$50,000 per year",
-   "annual_low_usd": 40000,
-   "annual_high_usd": 50000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Related experience may include: Account Manager, Rental Sales, Parts Sales, Service Manager, Customer Service Representative",
-   "extra_requirement": "4-year college degree in related field",
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-12-10",
-   "url": "https://salesjobs.now/jobs/outside-sales-representative-ce7fd482dc50"
   },
   {
    "id": "1500bc7b-5d3c-4550-a2fd-c1b923bb1c0c",
@@ -5353,6 +5677,31 @@
    "url": "https://salesjobs.now/jobs/national-account-management-representative-ecommerce-usa-d8c7c9300f4a"
   },
   {
+   "id": "f9aa7678-dd82-4a10-9bc3-54af91f0357b",
+   "company": "Integrity Express Logistics (IEL)",
+   "company_slug": "integrity-express-logistics",
+   "title": "Sales Account Executive",
+   "place": "Denver",
+   "states": [
+    "CO"
+   ],
+   "remote": false,
+   "setting": "phone",
+   "pay_text": "$50,000-$55,000 per year",
+   "annual_low_usd": 50000,
+   "annual_high_usd": 55000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "no_sales_experience_required",
+   "proof_quote": "Previous experience in sales, customer service or logistics is an asset, but not required.",
+   "extra_requirement": "Comfort with phone systems and load board software",
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://salesjobs.now/jobs/sales-account-executive-f9aa7678dd82"
+  },
+  {
    "id": "96165cb9-893a-4a01-96b1-ce9fa7eb5cdf",
    "company": "Hub Group",
    "company_slug": "hub-group",
@@ -5555,56 +5904,6 @@
    "url": "https://salesjobs.now/jobs/customer-success-manager-bilingual-381ae87fb21d"
   },
   {
-   "id": "85d80331-fa15-4ba6-820f-b79fdbae2d24",
-   "company": "Renova One",
-   "company_slug": "renova-one",
-   "title": "Account Manager",
-   "place": "Savannah, GA, United States",
-   "states": [
-    "GA"
-   ],
-   "remote": false,
-   "setting": "after",
-   "pay_text": "$55000-$60000/yr",
-   "annual_low_usd": 55000,
-   "annual_high_usd": 60000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-30",
-   "url": "https://salesjobs.now/jobs/account-manager-85d80331fa15"
-  },
-  {
-   "id": "aa5fd31f-7130-4261-91af-c0e258bba89e",
-   "company": "Renova One",
-   "company_slug": "renova-one",
-   "title": "Account Manager",
-   "place": "Jacksonville, FL, United States",
-   "states": [
-    "FL"
-   ],
-   "remote": false,
-   "setting": "after",
-   "pay_text": "$55000-$60000/yr",
-   "annual_low_usd": 55000,
-   "annual_high_usd": 60000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-30",
-   "url": "https://salesjobs.now/jobs/account-manager-aa5fd31f7130"
-  },
-  {
    "id": "cd6dfbd1-362c-4dac-87a9-3b0fa5c643a2",
    "company": "Samsara",
    "company_slug": "samsara",
@@ -5683,6 +5982,56 @@
    "url": "https://salesjobs.now/jobs/customer-business-manager-sales-business-operations-d9596133068f"
   },
   {
+   "id": "85d80331-fa15-4ba6-820f-b79fdbae2d24",
+   "company": "Renova One",
+   "company_slug": "renova-one",
+   "title": "Account Manager",
+   "place": "Savannah, GA, United States",
+   "states": [
+    "GA"
+   ],
+   "remote": false,
+   "setting": "after",
+   "pay_text": "$55000-$60000/yr",
+   "annual_low_usd": 55000,
+   "annual_high_usd": 60000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://salesjobs.now/jobs/account-manager-85d80331fa15"
+  },
+  {
+   "id": "aa5fd31f-7130-4261-91af-c0e258bba89e",
+   "company": "Renova One",
+   "company_slug": "renova-one",
+   "title": "Account Manager",
+   "place": "Jacksonville, FL, United States",
+   "states": [
+    "FL"
+   ],
+   "remote": false,
+   "setting": "after",
+   "pay_text": "$55000-$60000/yr",
+   "annual_low_usd": 55000,
+   "annual_high_usd": 60000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "Experience in sales support, account management, customer service, order processing, estimating, or a related role is required",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://salesjobs.now/jobs/account-manager-aa5fd31f7130"
+  },
+  {
    "id": "2c6abd04-6379-4f54-8f7b-ac74ef1cc792",
    "company": "GlobalFoundries",
    "company_slug": "globalfoundries",
@@ -5706,352 +6055,6 @@
    ],
    "posted": "2026-11-23",
    "url": "https://salesjobs.now/jobs/customer-business-manager-sales-business-operations-2c6abd046379"
-  },
-  {
-   "id": "9abebbae-ca41-4f84-84fd-60cc55ced83c",
-   "company": "Motorola Solutions",
-   "company_slug": "motorola-solutions",
-   "title": "Renewals Account Manager",
-   "place": "New Hampshire, US Offsite",
-   "states": [
-    "NH"
-   ],
-   "remote": false,
-   "setting": "phone",
-   "pay_text": "$70,000-$80,000 per year",
-   "annual_low_usd": 70000,
-   "annual_high_usd": 80000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "2+ years of experience in inside sales, account management, renewals, customer success, or a highly customer-facing support role",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-23",
-   "url": "https://salesjobs.now/jobs/renewals-account-manager-9abebbaeca41"
-  },
-  {
-   "id": "8b77ef61-715b-4755-a9c1-6f0db47b2ac1",
-   "company": "Microsoft",
-   "company_slug": "microsoft",
-   "title": "Cloud Solution Architect - Cloud & AI Data Platform",
-   "place": "United States",
-   "states": [],
-   "remote": false,
-   "setting": "after",
-   "pay_text": "$86,100 - $169,800 per year",
-   "annual_low_usd": 86100,
-   "annual_high_usd": 169800,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "4+ years experience working in a customer-facing role (e.g., internal and/or external).",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-21",
-   "url": "https://salesjobs.now/jobs/cloud-solution-architect-cloud-ai-data-platform-8b77ef61715b"
-  },
-  {
-   "id": "e78ef2e6-1a79-4127-a6e7-1efbeba4ad8d",
-   "company": "EquipmentShare",
-   "company_slug": "equipmentshare",
-   "title": "Sales Development Associate",
-   "place": "San Diego, CA, United States",
-   "states": [
-    "CA"
-   ],
-   "remote": false,
-   "setting": "phone",
-   "pay_text": "$60,000–$65,000/yr",
-   "annual_low_usd": 60000,
-   "annual_high_usd": 65000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "1-3 years of experience in sales, customer service, or construction-related industries preferred.",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://salesjobs.now/jobs/sales-development-associate-e78ef2e61a79"
-  },
-  {
-   "id": "b6d65b79-0569-4258-9d1c-74de45d892d7",
-   "company": "EquipmentShare",
-   "company_slug": "equipmentshare",
-   "title": "Sales Development Associate",
-   "place": "Poway, CA, United States",
-   "states": [
-    "CA"
-   ],
-   "remote": false,
-   "setting": "phone",
-   "pay_text": "$60,000–$65,000/yr",
-   "annual_low_usd": 60000,
-   "annual_high_usd": 65000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "1-3 years of experience in sales, customer service, or construction-related industries preferred.",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://salesjobs.now/jobs/sales-development-associate-b6d65b790569"
-  },
-  {
-   "id": "815d6078-5388-48dd-a049-7a3ea5b36473",
-   "company": "Bonusly",
-   "company_slug": "bonusly",
-   "title": "Sales Development Representative (Inbound)",
-   "place": "Boston, MA",
-   "states": [
-    "MA"
-   ],
-   "remote": false,
-   "setting": "phone",
-   "pay_text": "$48,000-$60,000 per year",
-   "annual_low_usd": 48000,
-   "annual_high_usd": 60000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "no_sales_experience_required",
-   "proof_quote": "0-2 years in an SDR, BDR, or inbound-focused sales role",
-   "extra_requirement": "HubSpot, ZoomInfo and AI tool experience",
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-inbound-815d60785388"
-  },
-  {
-   "id": "5f17c584-07ec-49c3-acda-3f5638e695a0",
-   "company": "Spot Freight",
-   "company_slug": "spot-freight",
-   "title": "Account Manager - Summer 2027",
-   "place": "Tempe, Arizona, United States",
-   "states": [
-    "AZ"
-   ],
-   "remote": false,
-   "setting": "phone",
-   "pay_text": "$50,000 per year",
-   "annual_low_usd": 50000,
-   "annual_high_usd": 50000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Sales and or customer service experience preferred.",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://salesjobs.now/jobs/account-manager-summer-2027-5f17c58407ec"
-  },
-  {
-   "id": "e2a64bb2-f5fb-4ddb-b727-91bcb3831e24",
-   "company": "3MG Roofing & Solar",
-   "company_slug": "3mg-roofing-and-solar",
-   "title": "Outside Sales Representative - Roofing",
-   "place": "Cleveland, OH, United States",
-   "states": [
-    "OH"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "up to $100,000–$200,000 per year",
-   "annual_low_usd": 100000,
-   "annual_high_usd": 200000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Prior sales or customer service experience preferred",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://salesjobs.now/jobs/outside-sales-representative-roofing-e2a64bb2f5fb"
-  },
-  {
-   "id": "f7051f56-556d-4dc3-ab34-01cd5e56d34b",
-   "company": "3MG Roofing & Solar",
-   "company_slug": "3mg-roofing-and-solar",
-   "title": "Outside Sales Representative - Roofing",
-   "place": "Kansas City, MO, United States",
-   "states": [
-    "MO"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "up to $100,000–$200,000 per year",
-   "annual_low_usd": 100000,
-   "annual_high_usd": 200000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Prior sales or customer service experience preferred",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://salesjobs.now/jobs/outside-sales-representative-roofing-f7051f56556d"
-  },
-  {
-   "id": "d08e929b-2008-4452-97ad-91b7d8c4ff65",
-   "company": "3MG Roofing & Solar",
-   "company_slug": "3mg-roofing-and-solar",
-   "title": "Outside Sales Representative - Roofing",
-   "place": "Daytona Beach, FL, United States",
-   "states": [
-    "FL"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "up to $100,000–$200,000 per year",
-   "annual_low_usd": 100000,
-   "annual_high_usd": 200000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Prior sales or customer service experience preferred",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://salesjobs.now/jobs/outside-sales-representative-roofing-d08e929b2008"
-  },
-  {
-   "id": "29db8f75-cfaa-469a-b144-c1230ce6b677",
-   "company": "Sectigo",
-   "company_slug": "sectigo",
-   "title": "Sales Development Representative",
-   "place": "Scottsdale, AZ, United States",
-   "states": [
-    "AZ"
-   ],
-   "remote": false,
-   "setting": "phone",
-   "pay_text": "$90,000 per year",
-   "annual_low_usd": 90000,
-   "annual_high_usd": 90000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Minimum of 1+ year of relevant work experience ideally in a high-velocity sales and/or customer-facing environment is required.",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-29db8f75cfaa"
-  },
-  {
-   "id": "e3ebbe40-a48d-475a-bc6b-a2e0112b623e",
-   "company": "Octus",
-   "company_slug": "octus",
-   "title": "Customer Success Specialist - Legal",
-   "place": "New York, New York, United States",
-   "states": [
-    "NY"
-   ],
-   "remote": false,
-   "setting": "after",
-   "pay_text": "$70,000-$75,000 per year",
-   "annual_low_usd": 70000,
-   "annual_high_usd": 75000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "0-2 years of working experience in a customer facing role;",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-19",
-   "url": "https://salesjobs.now/jobs/customer-success-specialist-legal-e3ebbe40a48d"
-  },
-  {
-   "id": "95aad08a-f1f4-4b94-8eb5-1353c017771d",
-   "company": "CooperCompanies",
-   "company_slug": "cooper-companies",
-   "title": "Associate Sales Representative-Orange County, CA/Denver, CO",
-   "place": "Remote (US)",
-   "states": [],
-   "remote": true,
-   "setting": "visits",
-   "pay_text": "$70,000-$80,000 per year",
-   "annual_low_usd": 70000,
-   "annual_high_usd": 80000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "0–2 years of experience in sales, business development, customer service, or other customer-facing roles",
-   "extra_requirement": "Experience using AI tools in a professional or academic context",
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-19",
-   "url": "https://salesjobs.now/jobs/associate-sales-representative-orange-county-ca-denver-co-95aad08af1f4"
-  },
-  {
-   "id": "178a9c6e-3b07-437e-965a-553797b5f55e",
-   "company": "Zenoti",
-   "company_slug": "zenoti",
-   "title": "Senior Customer Success Manager",
-   "place": "Seattle, Washington, United States",
-   "states": [
-    "WA"
-   ],
-   "remote": false,
-   "setting": "after",
-   "pay_text": "$90,000-$100,000 per year",
-   "annual_low_usd": 90000,
-   "annual_high_usd": 100000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "Experience in a SaaS, technology, or customer-facing role.",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-18",
-   "url": "https://salesjobs.now/jobs/senior-customer-success-manager-178a9c6e3b07"
-  },
-  {
-   "id": "526cdd7b-2232-4341-a8ad-02fd84ccb264",
-   "company": "Republic Services",
-   "company_slug": "republic-services",
-   "title": "Senior Territory Executive",
-   "place": "Escondido, CA, USA",
-   "states": [
-    "CA"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "$145,800-$200,550 per year",
-   "annual_low_usd": 145800,
-   "annual_high_usd": 200550,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "4 - 7 years of experience in a sales, account management, or customer facing role.",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-11-18",
-   "url": "https://salesjobs.now/jobs/senior-territory-executive-526cdd7b2232"
   }
  ]
 }
