@@ -1,15 +1,15 @@
 ---
 title: "Hospitality, Restaurant & Hotel to Salaried Sales"
-description: "40 live full-time US salaried sales roles accepting hospitality backgrounds. Updated 2027-01-01."
+description: "40 live full-time US salaried sales roles accepting hospitality backgrounds. Updated 2027-01-02."
 ---
 
 # Hospitality, Restaurant & Hotel to Salaried Sales
 
-**40 live salaried openings explicitly welcoming this background. Updated 2027-01-01.**
+**40 live salaried openings explicitly welcoming this background. Updated 2027-01-02.**
 
 Roles whose own postings explicitly welcome hospitality, restaurant, bar, hotel, or event experience.
 
-[Explore live openings & pay comparison on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?from=hospitality&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [US openings accepting your prior work by state](https://salesjobs.now/sales-jobs-from-other-work?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=transferable_work#work=hospitality) | [All salaried service-to-sales jobs](../README.md)
+[Explore live openings & pay comparison on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?from=hospitality&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 
 | Company | Role & Verbatim Posting Proof | Location | Posted Annual Pay |
 |---|---|---|---|

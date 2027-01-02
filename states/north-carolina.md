@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in North Carolina"
-description: "6 full-time salaried sales roles in North Carolina accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "6 full-time salaried sales roles in North Carolina accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Salaried Service-to-Sales Jobs in North Carolina
 
-**6 live salaried openings in North Carolina. Updated 2027-01-01.**
+**6 live salaried openings in North Carolina. Updated 2027-01-02.**
 
 [More entry-level sales roles in North Carolina on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=NC&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

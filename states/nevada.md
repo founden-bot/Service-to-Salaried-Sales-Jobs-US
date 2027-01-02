@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Nevada"
-description: "2 full-time salaried sales roles in Nevada accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "2 full-time salaried sales roles in Nevada accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Salaried Service-to-Sales Jobs in Nevada
 
-**2 live salaried openings in Nevada. Updated 2027-01-01.**
+**2 live salaried openings in Nevada. Updated 2027-01-02.**
 
 [More entry-level sales roles in Nevada on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=NV&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

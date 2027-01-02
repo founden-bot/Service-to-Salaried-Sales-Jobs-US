@@ -1,11 +1,11 @@
 ---
 title: "Customer Success & Account Management"
-description: "51 live US salaried customer success & account management openings welcoming service backgrounds. Updated 2027-01-01."
+description: "51 live US salaried customer success & account management openings welcoming service backgrounds. Updated 2027-01-02."
 ---
 
 # Customer Success & Account Management
 
-**51 live salaried openings. Updated 2027-01-01.**
+**51 live salaried openings. Updated 2027-01-02.**
 
 Working with customers who already bought: onboarding, renewals, and account growth.
 

@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Florida"
-description: "16 full-time salaried sales roles in Florida accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "16 full-time salaried sales roles in Florida accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Salaried Service-to-Sales Jobs in Florida
 
-**16 live salaried openings in Florida. Updated 2027-01-01.**
+**16 live salaried openings in Florida. Updated 2027-01-02.**
 
 [More entry-level sales roles in Florida on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=FL&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Louisiana"
-description: "1 full-time salaried sales roles in Louisiana accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "1 full-time salaried sales roles in Louisiana accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Salaried Service-to-Sales Jobs in Louisiana
 
-**1 live salaried openings in Louisiana. Updated 2027-01-01.**
+**1 live salaried openings in Louisiana. Updated 2027-01-02.**
 
 [More entry-level sales roles in Louisiana on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=LA&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

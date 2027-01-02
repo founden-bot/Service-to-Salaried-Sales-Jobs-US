@@ -1,11 +1,11 @@
 ---
 title: "Remote US Salaried Sales Jobs for Service Career Switchers"
-description: "40 remote US salaried sales roles accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "40 remote US salaried sales roles accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Remote US Salaried Sales Jobs for Service Career Switchers
 
-**40 remote US salaried openings. Updated 2027-01-01.**
+**40 remote US salaried openings. Updated 2027-01-02.**
 
 [Benchmark 2027 remote SDR starting pay on SalesJobs.Now](https://salesjobs.now/remote-sdr-career-switcher?from=hospitality-retail&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

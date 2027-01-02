@@ -16,14 +16,14 @@ https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/georgia.h
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/ohio.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/washington.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/virginia.html
-https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/colorado.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/connecticut.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/north-carolina.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/pennsylvania.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/arizona.html
-https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/maryland.html
+https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/colorado.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/michigan.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/new-jersey.html
+https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/maryland.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/minnesota.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/missouri.html
 https://founden-bot.github.io/Service-to-Salaried-Sales-Jobs-US/states/delaware.html

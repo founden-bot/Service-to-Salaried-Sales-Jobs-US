@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in South Carolina"
-description: "1 full-time salaried sales roles in South Carolina accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "1 full-time salaried sales roles in South Carolina accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Salaried Service-to-Sales Jobs in South Carolina
 
-**1 live salaried openings in South Carolina. Updated 2027-01-01.**
+**1 live salaried openings in South Carolina. Updated 2027-01-02.**
 
 [More entry-level sales roles in South Carolina on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=SC&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

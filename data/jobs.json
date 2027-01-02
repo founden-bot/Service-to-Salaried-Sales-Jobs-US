@@ -2,14 +2,14 @@
  "site": "https://salesjobs.now",
  "page": "https://salesjobs.now/service-to-sales-jobs",
  "license": "CC BY 4.0, credit SalesJobs.Now",
- "read": "2027-01-01",
- "total_open": 1055,
- "employers": 487,
+ "read": "2027-01-02",
+ "total_open": 1056,
+ "employers": 486,
  "posted_band_usd": {
-  "low": 72900,
-  "median": 72900,
-  "high": 72900,
-  "samples": 854
+  "low": 83600,
+  "median": 83600,
+  "high": 83600,
+  "samples": 856
  },
  "by_background": {
   "all": 240,
@@ -2052,6 +2052,31 @@
    "url": "https://salesjobs.now/jobs/retail-sales-representative-i-36ee40efc5ee"
   },
   {
+   "id": "4462fc7b-67fc-4afb-a24f-e1b688448703",
+   "company": "Everstory Partners",
+   "company_slug": "everstory-partners",
+   "title": "Sales Counselor",
+   "place": "Berkley, MI, United States",
+   "states": [
+    "MI"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$60000-$70000/yr",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 70000,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "One year of experience in sales, including outside sales, B2C sales, sales consulting, customer service",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-12-24",
+   "url": "https://salesjobs.now/jobs/sales-counselor-4462fc7b67fc"
+  },
+  {
    "id": "9b9dceef-089c-4fc9-8095-b628bc0afaaa",
    "company": "Boston Scientific",
    "company_slug": "boston-scientific",
@@ -2100,31 +2125,6 @@
    ],
    "posted": "2026-12-24",
    "url": "https://salesjobs.now/jobs/interventional-oncology-associate-sales-kansas-city-9f7ce7c6d12e"
-  },
-  {
-   "id": "cba80e9e-e897-493d-9c23-8bbf280d7514",
-   "company": "Everstory Partners",
-   "company_slug": "everstory-partners",
-   "title": "Sales Counselor",
-   "place": "Hebron, MD, United States",
-   "states": [
-    "MD"
-   ],
-   "remote": false,
-   "setting": "visits",
-   "pay_text": "$45000-$65000/yr",
-   "annual_low_usd": 45000,
-   "annual_high_usd": 65000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "service_experience_counts",
-   "proof_quote": "customer service, business development, account management, or other relationship-based roles preferred.",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-12-24",
-   "url": "https://salesjobs.now/jobs/sales-counselor-cba80e9ee897"
   },
   {
    "id": "7e999cbe-0393-446d-9db5-8b78dc0027cf",
@@ -5353,31 +5353,6 @@
    "url": "https://salesjobs.now/jobs/national-account-management-representative-ecommerce-usa-d8c7c9300f4a"
   },
   {
-   "id": "f9aa7678-dd82-4a10-9bc3-54af91f0357b",
-   "company": "Integrity Express Logistics (IEL)",
-   "company_slug": "integrity-express-logistics",
-   "title": "Sales Account Executive",
-   "place": "Denver",
-   "states": [
-    "CO"
-   ],
-   "remote": false,
-   "setting": "phone",
-   "pay_text": "$50,000-$55,000 per year",
-   "annual_low_usd": 50000,
-   "annual_high_usd": 55000,
-   "is_ote": false,
-   "base_salary_quote": null,
-   "proof_kind": "no_sales_experience_required",
-   "proof_quote": "Previous experience in sales, customer service or logistics is an asset, but not required.",
-   "extra_requirement": null,
-   "backgrounds": [
-    "customer-service"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://salesjobs.now/jobs/sales-account-executive-f9aa7678dd82"
-  },
-  {
    "id": "96165cb9-893a-4a01-96b1-ce9fa7eb5cdf",
    "company": "Hub Group",
    "company_slug": "hub-group",
@@ -6052,6 +6027,31 @@
    ],
    "posted": "2026-11-18",
    "url": "https://salesjobs.now/jobs/senior-customer-success-manager-178a9c6e3b07"
+  },
+  {
+   "id": "526cdd7b-2232-4341-a8ad-02fd84ccb264",
+   "company": "Republic Services",
+   "company_slug": "republic-services",
+   "title": "Senior Territory Executive",
+   "place": "Escondido, CA, USA",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "setting": "visits",
+   "pay_text": "$145,800-$200,550 per year",
+   "annual_low_usd": 145800,
+   "annual_high_usd": 200550,
+   "is_ote": false,
+   "base_salary_quote": null,
+   "proof_kind": "service_experience_counts",
+   "proof_quote": "4 - 7 years of experience in a sales, account management, or customer facing role.",
+   "extra_requirement": null,
+   "backgrounds": [
+    "customer-service"
+   ],
+   "posted": "2026-11-18",
+   "url": "https://salesjobs.now/jobs/senior-territory-executive-526cdd7b2232"
   }
  ]
 }

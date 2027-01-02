@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Hawaii"
-description: "2 full-time salaried sales roles in Hawaii accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "2 full-time salaried sales roles in Hawaii accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Salaried Service-to-Sales Jobs in Hawaii
 
-**2 live salaried openings in Hawaii. Updated 2027-01-01.**
+**2 live salaried openings in Hawaii. Updated 2027-01-02.**
 
 [More entry-level sales roles in Hawaii on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=HI&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

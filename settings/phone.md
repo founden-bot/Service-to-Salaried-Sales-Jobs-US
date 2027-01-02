@@ -1,11 +1,11 @@
 ---
 title: "Inside & Phone Sales (SDR, BDR, Inside Sales)"
-description: "94 live US salaried inside & phone sales (sdr, bdr, inside sales) openings welcoming service backgrounds. Updated 2027-01-01."
+description: "93 live US salaried inside & phone sales (sdr, bdr, inside sales) openings welcoming service backgrounds. Updated 2027-01-02."
 ---
 
 # Inside & Phone Sales (SDR, BDR, Inside Sales)
 
-**94 live salaried openings. Updated 2027-01-01.**
+**93 live salaried openings. Updated 2027-01-02.**
 
 Desk-based or remote phone and video sales roles with posted annual salary.
 
@@ -93,7 +93,6 @@ Desk-based or remote phone and video sales roles with posted annual salary.
 | Revelyst | [Inside Sales Representative (Central)](https://salesjobs.now/jobs/inside-sales-representative-central-18235beea03e?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "1–3 years of experience in inside sales, customer service, or a related role" | Remote (US) | $60,000-$75,000 per year |
 | Access Systems | [Sales Representative](https://salesjobs.now/jobs/sales-representative-16b9a51f0d63?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Have at least one year of full-time experience in sales, customer service, account management, or another goal-driven environment" | Sioux Falls, SD, United States | $70,000-$80,000 per year |
 | HUNGRY Marketplace | [Sales Development Representative](https://salesjobs.now/jobs/sales-development-representative-1aae47c5574e?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "0-2 years of professional experience (sales internship, customer service, or other client facing experience is a plus)" (Also asks: Bachelor's degree or equivalent work experience) | Nashville, TN, United States | $50,000/yr |
-| Integrity Express Logistics (IEL) | [Sales Account Executive](https://salesjobs.now/jobs/sales-account-executive-f9aa7678dd82?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_No sales experience required:_ "Previous experience in sales, customer service or logistics is an asset, but not required." | Denver | $50,000-$55,000 per year |
 | Hub Group | [Brokerage Sales Representative](https://salesjobs.now/jobs/brokerage-sales-representative-96165cb9893a?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Preferred 1+ year of B2B sales, retail sales or service experience: Interacting with consumers recommending products or services" | Toledo, OH, United States | $55,000-$75,000 per year |
 | Hub Group | [Brokerage Sales Representative](https://salesjobs.now/jobs/brokerage-sales-representative-78c60592e049?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Preferred 1+ year of B2B sales, retail sales or service experience: Interacting with consumers recommending products or services" | Pittsburgh, PA +7 more | $75,000 / year |
 | Hub Group | [Brokerage Sales Representative](https://salesjobs.now/jobs/brokerage-sales-representative-3cbb058f8018?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "Preferred 1+ year of B2B sales, retail sales or service experience: Interacting with consumers recommending products or services" | Tampa, FL, United States | up to $46,400/ year |

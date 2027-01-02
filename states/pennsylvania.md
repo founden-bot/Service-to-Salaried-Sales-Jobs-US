@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Pennsylvania"
-description: "6 full-time salaried sales roles in Pennsylvania accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "6 full-time salaried sales roles in Pennsylvania accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Salaried Service-to-Sales Jobs in Pennsylvania
 
-**6 live salaried openings in Pennsylvania. Updated 2027-01-01.**
+**6 live salaried openings in Pennsylvania. Updated 2027-01-02.**
 
 [More entry-level sales roles in Pennsylvania on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=PA&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

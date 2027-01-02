@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in Ohio"
-description: "9 full-time salaried sales roles in Ohio accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "9 full-time salaried sales roles in Ohio accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Salaried Service-to-Sales Jobs in Ohio
 
-**9 live salaried openings in Ohio. Updated 2027-01-01.**
+**9 live salaried openings in Ohio. Updated 2027-01-02.**
 
 [More entry-level sales roles in Ohio on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=OH&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 

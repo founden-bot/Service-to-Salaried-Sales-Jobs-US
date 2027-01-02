@@ -1,11 +1,11 @@
 ---
 title: "Salaried Service-to-Sales Jobs in California"
-description: "33 full-time salaried sales roles in California accepting customer-facing service backgrounds. Updated 2027-01-01."
+description: "34 full-time salaried sales roles in California accepting customer-facing service backgrounds. Updated 2027-01-02."
 ---
 
 # Salaried Service-to-Sales Jobs in California
 
-**33 live salaried openings in California. Updated 2027-01-01.**
+**34 live salaried openings in California. Updated 2027-01-02.**
 
 [More entry-level sales roles in California on SalesJobs.Now](https://salesjobs.now/service-to-sales-jobs?state=CA&utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027) | [All salaried service-to-sales jobs](../README.md)
 
@@ -44,3 +44,4 @@ description: "33 full-time salaried sales roles in California accepting customer
 | Samsara | [Customer Success Manager, Scale](https://salesjobs.now/jobs/customer-success-manager-scale-cd6dfbd1362c?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "2 – 4+ years of experience in a customer success, account management, sales, or strategic consulting role." (Also asks: Bachelor's degree from a 4-year institution) | Remote (US) | $72,887.5-$110,250 per year |
 | EquipmentShare | [Sales Development Associate](https://salesjobs.now/jobs/sales-development-associate-e78ef2e61a79?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "1-3 years of experience in sales, customer service, or construction-related industries preferred." | San Diego, CA, United States | $60,000–$65,000/yr |
 | EquipmentShare | [Sales Development Associate](https://salesjobs.now/jobs/sales-development-associate-b6d65b790569?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "1-3 years of experience in sales, customer service, or construction-related industries preferred." | Poway, CA, United States | $60,000–$65,000/yr |
+| Republic Services | [Senior Territory Executive](https://salesjobs.now/jobs/senior-territory-executive-526cdd7b2232?utm_source=github&utm_medium=service-to-sales-list&utm_campaign=service-to-sales-2027)<br>_Service experience counts:_ "4 - 7 years of experience in a sales, account management, or customer facing role." | Escondido, CA, USA | $145,800-$200,550 per year |
